@@ -79,7 +79,7 @@ ELENA: Mostly doctors inject. Some nurses, under supervision. Very strict. Very 
 
 SOFIA: And price?
 
-GRACE: Germans pay for quality, so prices are close to the U.S., which protects our four twenty-five. But they don't trust marketing at all. If we walk in with glossy brochures, we lose. If we walk in with evidence, they listen.
+GRACE: Germans pay for quality, so prices are close to U.S. levels, which protects our four twenty-five. But they don't trust marketing at all. If we walk in with glossy brochures, we lose. If we walk in with evidence, they listen.
 
 ZOE: Then our evidence-first style might actually work there.
 
@@ -247,7 +247,7 @@ CLAIRE: I'm a structural engineer, Noah. I understand projects. I also understan
 
 NOAH: Loads?
 
-CLAIRE: Every bridge has a maximum load. Go above it, and something cracks, and it's usually not where you're looking. You watch the main span, and the failure starts in some small joint nobody checked for months. People are the same.
+CLAIRE: Every bridge has a maximum load. Go above it, and something cracks, and it's usually not where you're looking. You watch the main span, and the failure starts in some small joint nobody has checked in months. People are the same.
 
 NOAH: You sound like my father.
 

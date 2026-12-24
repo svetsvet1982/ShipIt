@@ -101,7 +101,7 @@ TOM: It would be, Representative, if I'd come alone. That's why I asked Mr. Benn
 
 HOLLIS: And are you being paid by Veyra? Now or later?
 
-TOM: No. Not for twelve months, by agreement. I'm an unpaid adviser to a patient safety coalition.
+TOM: No. Not for twelve months, by agreement. I'm an unpaid advisor to a patient safety coalition.
 
 HOLLIS: Then I'll take you at your word. For now.
 
@@ -111,7 +111,7 @@ ELENA: Thank you. I'm available for medical questions. I won't take more than I'
 
 HOLLIS: Dr. Ruiz, Ms. Dunn says her injectors are careful. Why isn't careful enough?
 
-ELENA: Because care prevents most problems, but training is what saves you when one happens anyway. When a vessel is blocked, you have minutes. You need to recognise it, have the enzyme, know the dose, and have a doctor to call. A weekend course teaches the first injection. It doesn't teach the worst minute.
+ELENA: Because care prevents most problems, but training is what saves you when one happens anyway. When a vessel is blocked, you have minutes. You need to recognize it, have the enzyme, know the dose, and have a doctor to call. A weekend course teaches the first injection. It doesn't teach the worst minute.
 
 CRYSTAL: My injectors carry the enzyme.
 

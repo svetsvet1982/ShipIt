@@ -23,7 +23,7 @@ MARCUS: Net sixty means they pay us sixty days after delivery. For a chain this 
 
 SOFIA: How much, Marcus?
 
-MARCUS: If Glow buys a million dollars a month, we deliver, pay our own suppliers, and then wait two months for their money. That's two million dollars in the air at any moment, and it doesn't come back until the deal ends.
+MARCUS: If Glow buys a million dollars a month, we deliver, pay our own suppliers, and then wait two months for their money. That's two million dollars tied up at any moment, and it doesn't come back until the deal ends.
 
 DEREK: Can we survive that?
 
@@ -31,7 +31,7 @@ MARCUS: Yes. But it shortens our runway. By about six weeks.
 
 SOFIA: Then our walk-away points. Say them out loud. So nobody improvises in the room.
 
-MARCUS: Payment terms: no worse than Net forty-five.
+MARCUS: Payment terms: no worse than net forty-five.
 
 DEREK: Exclusivity: none. We won't stop selling to independent clinics. Keisha. Haddad. Everyone.
 
@@ -103,7 +103,7 @@ GREG: That's very noble. It's also bad for my competitive position.
 
 SOFIA: Can I ask why you want exclusivity? What problem does it solve for you?
 
-GREG: Marketing. Right now every medspa says it's safe, and patients can't tell the difference. I want patients in the Southwest to hear 'Ready-certified' and think of one name. I want them to say, 'That means Glow.'
+GREG: Marketing. Right now every medspa says it's safe, and patients can't tell the difference. I want patients in the Southwest to hear "Ready-certified" and think of one name. I want them to say, "That means Glow."
 
 SOFIA: That's a real goal. But exclusivity isn't the only way to get there.
 
@@ -257,7 +257,7 @@ NOAH: Get it in writing. All of it.
 
 DIANE: Noah. Please. That's my line.
 
-MARCUS: One more thing. Greg asked about "new products." Sixty days early access.
+MARCUS: One more thing. Greg asked about "new products." Sixty days' early access.
 
 NOAH: We only have one product.
 
@@ -323,7 +323,7 @@ ZOE: I've been waiting a year for someone to say that. It's not just a drawing, 
 
 소피아: 얼마나요, 마커스?
 
-마커스: 글로우가 한 달에 백만 달러를 사면, 우린 납품하고, 우리 공급사한테 돈을 내고, 그다음 두 달을 기다려야 해. 그러면 언제든 200만 달러가 공중에 떠 있는 거고, 그 돈은 거래가 끝날 때까지 돌아오지 않아.
+마커스: 글로우가 한 달에 백만 달러를 사면, 우린 납품하고, 우리 공급사한테 돈을 내고, 그다음 두 달을 기다려야 해. 그러면 언제든 200만 달러가 묶여 있는 거고, 그 돈은 거래가 끝날 때까지 돌아오지 않아.
 
 데릭: 우리가 그걸 버틸 수 있어요?
 

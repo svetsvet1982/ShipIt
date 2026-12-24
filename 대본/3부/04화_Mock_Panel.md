@@ -43,7 +43,7 @@ REESE: Perfect. That's exactly the length of a good panel answer.
 
 GRACE: The meeting is in two weeks. Tuesday. Nine a.m.
 
-REESE: Public. Televised online. Journalists. Competitors. Halvern will be watching.
+REESE: Public. Streamed online. Journalists. Competitors. Halvern will be watching.
 
 ELENA: Then let's practice until we're boring. Boring is safe.
 
@@ -149,7 +149,7 @@ ELENA: We don't claim that. We measured dissolution speed. Not clinical outcomes
 
 STEIN: But that's what you want doctors to believe. Isn't it?
 
-ELENA: We want accurate information. Outcomes would need a much larger study.
+ELENA: We want doctors to have accurate information. Outcomes would need a much larger study.
 
 STEIN: So you admit you can't prove better outcomes.
 
@@ -451,7 +451,7 @@ FDA는 새로운 주장이나 판단이 어려운 제품에 대해 외부 전문
 
 스타인: 하지만 의사들이 그걸 믿길 원하잖아요. 아닌가요?
 
-엘레나: 저희는 정확한 정보를 원합니다. 임상 결과는 훨씬 큰 연구가 필요합니다.
+엘레나: 저희는 의사들이 정확한 정보를 갖기를 원합니다. 임상 결과는 훨씬 큰 연구가 필요합니다.
 
 스타인: 그러니까 더 나은 결과는 증명 못 한다고 인정하는 거네요.
 

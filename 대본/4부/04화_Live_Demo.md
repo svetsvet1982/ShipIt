@@ -123,7 +123,7 @@ ELENA: Mine.
 
 ELENA: Before we start, three words. A demonstration, not data.
 
-COLE: That's five words.
+COLE: That's four words.
 
 WADE: She's a dermatologist, Brian. Not a mathematician.
 
@@ -259,7 +259,7 @@ DEREK: Kyle is telling doctors, "Veyra dissolves faster. So it won't last."
 
 ZOE: That's false! Twelve months. Seventy-one versus seventy.
 
-DEREK: I know it's false. But it sounds logical, and that's why it's dangerous. A busy doctor hears 'faster to dissolve' and thinks 'breaks down faster.' Nobody checks the twelve-month data.
+DEREK: I know it's false. But it sounds logical, and that's why it's dangerous. A busy doctor hears "faster to dissolve" and thinks "breaks down faster." Nobody checks the twelve-month data.
 
 NOAH: Then we answer it. Calmly. With data. Every rep. Same words.
 
@@ -429,7 +429,7 @@ ZOE: A battlecard. Monday morning. I'll bring the coffee. Derek brings Kyle's li
 
 엘레나: 시작 전에 세 단어. 시연이지, 데이터가 아니다.
 
-콜: 다섯 단어인데요.
+콜: 네 단어인데요.
 
 웨이드: 피부과 의사예요, 브라이언. 수학자가 아니라.
 

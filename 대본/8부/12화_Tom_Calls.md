@@ -231,7 +231,7 @@ NOAH: It's the only one that matters.
 
 TOM: …Accepted. All three.
 
-NOAH: And Elena's coalition wants you as an adviser. Unpaid. She said she'll be watching you. Kindly.
+NOAH: And Elena's coalition wants you as an advisor. Unpaid. She said she'll be watching you. Kindly.
 
 ### 마무리 — 오후 2시
 
@@ -293,7 +293,7 @@ NOAH: And on the same side as me. This time, the same side.
 > 1. **Information:** Public record and personal experience only. No Castellan/Halvern confidential information.
 > 2. **Independence:** No compensation or employment from Veyra for 12 months.
 > 3. **Accountability:** Witness states his own past conduct in his own words.
-> 4. **Role:** Unpaid adviser to the Texas Patient Safety Coalition (Chair: Dr. Elena Ruiz) — not a Veyra role.
+> 4. **Role:** Unpaid advisor to the Texas Patient Safety Coalition (Chair: Dr. Elena Ruiz) — not a Veyra role.
 > 5. **Counsel:** Each party reviews its own written statement with its own lawyer.
 
 ### ④ 긴 발화 분석

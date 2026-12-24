@@ -157,7 +157,7 @@ NOVAK: The primary endpoint. Wrinkle improvement at six months.
 
 ELENA: Measured on the standard five-point scale. By blinded evaluators.
 
-NOVAK: And a "responder" is a patient who improves at least one point.
+NOVAK: And a "responder" is a patient who improves by at least one point.
 
 PRIYA: So we compare the percentage of responders. Veyra versus Lumaderm.
 

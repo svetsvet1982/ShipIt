@@ -137,7 +137,7 @@ PRIYA: Then we redesign it. If redesign fails, we stop. Data decides.
 
 LEO: You'd really stop?
 
-PRIYA: Our first rule is "First, do no harm." That's Elena's rule, and it includes wasting your career. If the data says stop, we stop, and we tell you honestly, not at the last minute.
+PRIYA: Our first rule is "First, do no harm." That's Elena's rule, and that includes not wasting your career. If the data says stop, we stop, and we tell you honestly, not at the last minute.
 
 LEO: That's… not what I expected to hear. Thank you.
 
@@ -175,7 +175,7 @@ PRIYA: Stock options. Do you know how they work?
 
 LEO: Roughly. The right to buy shares later. At today's price.
 
-NOAH: Exactly. That price is called the strike price, and today it's very low, because we're tiny and risky. If Veyra succeeds, your shares are worth much more than you paid.
+NOAH: Exactly. That price is called the strike price, and today it's very low, because we're tiny and risky. If Veyra succeeds, your shares will be worth much more than you paid.
 
 LEO: So the bigger the risk, the better the deal. If it works.
 
@@ -213,7 +213,7 @@ NOAH: How many options?
 
 PRIYA: One percent of the company. Vesting over four years.
 
-NOAH: One percent of our first employee. That feels right.
+NOAH: One percent for our first employee. That feels right.
 
 MARCUS: And insurance from January. In writing, before he signs.
 
@@ -229,7 +229,7 @@ MARCUS: Test tubes don't talk back. People do. You'll learn.
 
 PRIYA: Any advice?
 
-MARCUS: Tell him what "good" looks like. Then get out of his way. In the Army, we called it commander's intent. Give the goal clearly, and let the soldier find the route.
+MARCUS: Tell him what "good" looks like. Then get out of his way. In the Army, we called it commander's intent. Make the goal clear, and let the soldier find the route.
 
 PRIYA: "What good looks like." I'll write that down.
 

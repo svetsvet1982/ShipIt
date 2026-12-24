@@ -116,7 +116,7 @@ STEIN: Then I'll contribute the most. Problem solved.
 
 ELENA: I believe you will.
 
-STEIN: Three. I want a lips arm in the trial. Lips are where patients are.
+STEIN: Three. I want a lips arm in the trial. Lips are where the patients are.
 
 NOAH: I'm afraid that's outside our protocol.
 

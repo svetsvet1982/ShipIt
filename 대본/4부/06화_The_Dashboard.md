@@ -43,7 +43,7 @@ GRACE: Clinical trials are just very slow dashboards.
 
 TASHA: I'm nervous. I think one red is mine.
 
-ZOE: Nobody owns a red, Tasha. We all own the funnel. If one stage is slow, it usually means something upstream or downstream is broken, so we fix it together, not blame one person.
+ZOE: Nobody owns a red, Tasha. We all own the funnel. If one stage is slow, it usually means something upstream or downstream is broken, so we fix it together instead of blaming one person.
 
 NOAH: Good rule. Go.
 
@@ -155,7 +155,7 @@ ZOE: Which brings me to the third red. Digital ads.
 
 MARCUS: You said two reds.
 
-ZOE: I upgraded it this morning. Conversion rate, zero point four percent.
+ZOE: I moved it to red this morning. Conversion rate, zero point four percent.
 
 GRACE: We spent one hundred eighty thousand dollars. Eleven clinics came from ads.
 
@@ -463,7 +463,7 @@ MARCUS: Then let's make it a big number. Starting tomorrow.
 
 마커스: 빨강 둘이라고 했잖아.
 
-조이: 오늘 아침에 올렸어요. 전환율 0.4퍼센트.
+조이: 오늘 아침에 빨강으로 바꿨어요. 전환율 0.4퍼센트.
 
 그레이스: 18만 달러를 썼어요. 광고로 온 병원은 11곳.
 

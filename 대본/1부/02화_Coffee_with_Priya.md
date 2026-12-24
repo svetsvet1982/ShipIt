@@ -97,7 +97,7 @@ NOAH: Two point four! Priya, that's huge.
 
 PRIYA: In a test tube. Not in a human face. Big difference.
 
-NOAH: Okay, but it's a start. Why didn't anyone build it?
+NOAH: Okay, but it's a start. Why hasn't anyone built it?
 
 PRIYA: Nobody asked. I graduated, Halvern hired me, and life happened. To be honest, I thought the idea was interesting, but I never believed anyone would pay to build it.
 
@@ -113,7 +113,7 @@ NOAH: Every injector who's ever had a complication. That's who. Last night I wat
 
 PRIYA: Show me the data. How many complications? How often?
 
-NOAH: I don't have the numbers yet, and I know that's a problem. But the doctor said complications are growing, because more people are getting filler at cheap places like Lily did.
+NOAH: I don't have the numbers yet, and I know that's a problem. But the doctor said complications are rising, because more people are getting filler at cheap places like Lily did.
 
 PRIYA: "A doctor said" is a story. I need data.
 

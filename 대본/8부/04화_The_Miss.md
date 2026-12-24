@@ -73,7 +73,7 @@ DANA: Thank you. I'll get back in the queue.
 
 OPERATOR: Next question, Sandra Liu.
 
-SANDRA: Thanks. On Korea, your competitor has cut prices three times this year, and you're holding a premium of nearly three times. At what point does holding your price stop being a strategy and start being stubbornness?
+SANDRA: Thanks. On Korea, your competitor has cut prices three times this year, and you're holding a price nearly three times theirs. At what point does holding your price stop being a strategy and start being stubbornness?
 
 RUTH: Good question. Answer with the reorder rate.
 
@@ -93,7 +93,7 @@ ETHAN: Thanks. You've missed your first quarter and cut the outlook below the St
 
 RUTH: Steady. Page forty-one.
 
-NOAH: Selling only to licensed medical professionals isn't a constraint we tolerate; it's the reason doctors choose us, and the reason a competitor can't copy us without giving up most of its own business. It's a growth we will never chase, and it's in our S-1, page forty-one.
+NOAH: Selling only to licensed medical professionals isn't a constraint we tolerate; it's the reason doctors choose us, and the reason a competitor can't copy us without giving up most of its own business. It's growth we will never chase, and it's in our S-1, page forty-one.
 
 ETHAN: Even if it costs you the stock price?
 
@@ -279,7 +279,7 @@ GRACE: Already sent. Noah, the serial scans caught it. The system works. Now we 
 | 4 | before anyone has to ask | 누가 묻기 전에 | 장면1. 나쁜 소식 선제 공개. |
 | 5 | Judge us by how we respond, not by whether it slips. | 밀리느냐가 아니라 어떻게 대응하느냐로 판단해 달라. | 장면1. 신뢰 회복 논리. |
 | 6 | We built it from what we've learned, not from what we hope. | 바라는 게 아니라 배운 것으로 만들었다. | 장면1. 가이던스 근거. |
-| 7 | a growth we will never chase | 절대 좇지 않을 성장 | 장면1. 원칙 방어. |
+| 7 | growth we will never chase | 절대 좇지 않을 성장 | 장면1. 원칙 방어. |
 | 8 | I'd rather earn your trust slowly than borrow it quickly. | 신뢰를 빨리 빌리기보다 천천히 얻겠다. | 장면1. 콜 마무리. |
 | 9 | I let the plan get ahead of the evidence. | 계획이 증거보다 앞서가게 놔뒀다. | 절정·전환. 리더의 책임 인정. |
 | 10 | Management credibility: unusually high. | 경영진 신뢰도: 이례적으로 높음. | 절정·전환. 애널리스트 평가. |

@@ -125,7 +125,7 @@ NOAH: "At ten fourteen p.m. in Seoul, a doctor saw a patient's skin turn white. 
 
 SANDRA: …Then?
 
-NOAH: Thirteen minutes. A trained doctor who recognised the signs. A traced syringe, so we knew exactly where it came from. A hotline that answered in two languages. That's the system, and that's what you'd really be investing in, more than the filler itself.
+NOAH: Thirteen minutes. A trained doctor who recognized the signs. A traced syringe, so we knew exactly where it came from. A hotline that answered in two languages. That's the system, and that's what you'd really be investing in, more than the filler itself.
 
 RUTH: Sandra Liu again. Second meeting. She asked for it. That never happens.
 
@@ -197,7 +197,7 @@ PAUL: Twenty-three million is a lot of Line C, Noah.
 
 NOAH: Jonathan, who's in the book at twenty-nine? Who drops out?
 
-JONATHAN: Mostly the long-only funds drop their size, because they're disciplined about valuation and twenty-nine is above where they modelled it. The fast money stays, since they expect a pop either way and they're planning to sell into it.
+JONATHAN: Mostly the long-only funds cut their orders, because they're disciplined about valuation and twenty-nine is above where they modeled it. The fast money stays, since they expect a pop either way and they're planning to sell into it.
 
 NOAH: So at twenty-nine, we get more money. And worse shareholders.
 
@@ -215,7 +215,7 @@ NOAH: They'll complain for a day. A bad shareholder complains for ten years.
 
 JONATHAN: It's your company. But the pricing committee must approve. Elaine?
 
-ELAINE: I'm here. On speaker. In my pyjamas. Paul, your view?
+ELAINE: I'm here. On speaker. In my pajamas. Paul, your view?
 
 PAUL: My head says twenty-nine, because twenty-three million is real money for Line C. My experience says twenty-seven. A first day that's too flat scares long-term holders too, and a little room for them to win early buys a lot of loyalty later.
 

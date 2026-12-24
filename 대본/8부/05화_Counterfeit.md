@@ -177,7 +177,7 @@ NOAH: Then let's call the platform together. Now. Before the weekend.
 
 ANH: Platforms move slowly on Fridays. Be prepared to push.
 
-DIANE: Pushing is my favourite part. In writing.
+DIANE: Pushing is my favorite part. In writing.
 
 ELENA: Push with patients, not just paperwork. That's what moves people.
 

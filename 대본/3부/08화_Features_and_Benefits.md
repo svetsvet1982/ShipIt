@@ -179,7 +179,7 @@ ZOE: That's the message house. After lunch.
 
 MARCUS: A house. Another metaphor.
 
-ZOE: Roof, pillars, foundation. You'll love it. It's basically an Army structure.
+ZOE: Roof, pillars, foundation. You'll love it. It's basically an army structure.
 
 ### 절정·전환 — 메시지 하우스와 법무 검토
 
@@ -213,7 +213,7 @@ DIANE: Yes. Metaphor plus data. Never metaphor alone. A metaphor on its own invi
 
 ZOE: So every ad says: "Dissolves 2.8 times faster with hyaluronidase. Forty-subject study."
 
-DIANE: And the limitation sentence. In readable size. Not tiny letters.
+DIANE: And the limitation sentence. In a readable size. Not tiny letters.
 
 ZOE: In cosmetics, we used very tiny letters.
 
@@ -245,7 +245,7 @@ ZOE: I'll take it.
 
 NOAH: Zoe, how do you feel? Day four.
 
-ZOE: Like I learned more in four days than in four years of lipstick. In cosmetics, the words came first and the facts followed. Here it's the other way around, and honestly, I like it.
+ZOE: Like I learned more in four days than in twelve years of lipstick. In cosmetics, the words came first and the facts followed. Here it's the other way around, and honestly, I like it.
 
 ELENA: You made me write marketing today. I'll never forgive you.
 
@@ -547,7 +547,7 @@ NOAH: I know. And I know who decides. It isn't me.
 
 노아: 조이, 기분 어때요? 4일째.
 
-조이: 립스틱 4년보다 나흘 동안 더 많이 배운 기분이에요. 화장품에선 말이 먼저고 사실이 뒤따랐어요. 여긴 정반대인데, 솔직히 그게 좋아요.
+조이: 립스틱 12년보다 나흘 동안 더 많이 배운 기분이에요. 화장품에선 말이 먼저고 사실이 뒤따랐어요. 여긴 정반대인데, 솔직히 그게 좋아요.
 
 엘레나: 오늘 날 마케팅하게 만들었어요. 절대 용서 안 할 거예요.
 

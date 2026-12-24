@@ -109,7 +109,7 @@ PRIYA: Not anymore. The EU made new rules. They call it MDR.
 
 MARCUS: MDR. Another acronym. Translate, please.
 
-PRIYA: Medical Device Regulation. It's stricter and slower than the old system, and it asks for more clinical data. So a lot of companies that planned on Europe as the easy route are rethinking it.
+PRIYA: Medical Device Regulation. It's stricter and slower than the old system, and it asks for more clinical data. So a lot of companies that counted on Europe as the easy route are rethinking it.
 
 NOAH: So Europe isn't the shortcut it used to be.
 
@@ -261,7 +261,7 @@ PRIYA: For Thursday, bring your Halvern contract. The whole thing.
 
 NOAH: Page six, section four. I've read it forty times.
 
-MARCUS: Read it forty-one. The lawyer will ask.
+MARCUS: Make it forty-one. The lawyer will ask.
 
 NOAH: Copy that.
 
@@ -410,7 +410,7 @@ NOAH: Copy that.
 
 마커스: MDR. 또 약자네. 번역 좀.
 
-프리야: 의료기기 규정이요. 예전 제도보다 더 엄격하고 더 느리고, 임상 데이터도 더 많이 요구해요. 그래서 유럽을 쉬운 길로 계획했던 많은 회사들이 다시 생각하고 있어요.
+프리야: 의료기기 규정이요. 예전 제도보다 더 엄격하고 더 느리고, 임상 데이터도 더 많이 요구해요. 그래서 유럽을 쉬운 길로 여겼던 많은 회사들이 다시 생각하고 있어요.
 
 노아: 그러니까 유럽이 예전 같은 지름길은 아니네.
 

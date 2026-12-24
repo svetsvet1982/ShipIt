@@ -49,7 +49,7 @@ MARCUS: She's not joking. I've seen her grade papers. It's brutal.
 
 ### 장면1 — Denise의 검토
 
-NOAH: Okay. This is our five-year model. Costs on the left, timeline on the top.
+NOAH: Okay. This is our five-year model. Costs on the left, timeline across the top.
 
 DENISE: Where's your revenue?
 
@@ -169,7 +169,7 @@ DENISE: And after that?
 
 NOAH: After that, we're in the red. Unless we raise money.
 
-ELENA: What about you personally, Noah? How long can you live?
+ELENA: What about you personally, Noah? How long can you last?
 
 NOAH: My personal runway? About seven months. If I eat a lot of rice. I quit a good salary at Halvern, so every month without funding comes straight out of my savings.
 

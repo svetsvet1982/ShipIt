@@ -175,7 +175,7 @@ JASMINE: A photo guide. What blanching looks like on different skin tones.
 
 TASHA: Yes! Most guides only show light skin. That's a real gap.
 
-NOAH: Expiry dates?
+NOAH: Expiration dates?
 
 TASHA: A sticker on the lid. And an automatic reminder email. Every quarter.
 

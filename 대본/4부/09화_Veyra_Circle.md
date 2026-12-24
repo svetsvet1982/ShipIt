@@ -143,7 +143,7 @@ ZOE: Unchecked? Nobody checks boxes. We'll lose eighty percent.
 
 DIANE: Then earn the twenty percent. People who choose to hear from us actually want to. Pre-checked boxes might look good on a dashboard, but they're a lawsuit waiting to happen.
 
-NINA: At my last company, opt-in users opened emails three times more. Quality over quantity.
+NINA: At my last company, opt-in users opened emails three times as often. Quality over quantity.
 
 ZOE: Three times? …Okay. I can sell that to myself.
 

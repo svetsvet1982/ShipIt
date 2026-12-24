@@ -57,7 +57,7 @@ ZOE: But we've always said it! He's attacking us for being honest.
 
 NOAH: Then we thank him for repeating it. Next. Point one. Fear marketing.
 
-DEREK: Partly fair. "Emergency exit" does sound dramatic.
+DEREK: Partly fair. "Fire exit" does sound dramatic.
 
 ELENA: But occlusions are real. Sixty-one percent of webinar doctors had one.
 
@@ -129,7 +129,7 @@ PIERCE: You're not here to defend yourself?
 
 NOAH: Not today. Today, I'm here to listen.
 
-PIERCE: Hmm. Let me tell you why I posted. Last week, a patient cancelled her appointment. She'd been with me for twelve years. Twelve years, and suddenly she didn't trust me.
+PIERCE: Hmm. Let me tell you why I posted. Last week, a patient canceled her appointment. She'd been with me for twelve years. Twelve years, and suddenly she didn't trust me.
 
 ELENA: Why?
 

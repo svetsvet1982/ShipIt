@@ -107,7 +107,7 @@ ELENA: And if Halvern wins?
 
 RAYMOND: Worst case, an injunction. You stop selling, and you pay damages on top of that. I'm not saying this to scare you. I'm saying it because companies that ignore letters like this sometimes discover the worst case in a courtroom.
 
-NOAH: Why now? Their patent is six years old. We've sold for a full year.
+NOAH: Why now? Their patent is six years old. We've been selling for a full year.
 
 RAYMOND: Timing is strategy. What happened recently? For you? For them?
 
@@ -175,7 +175,7 @@ NOAH: Today. Before they hear it from someone else. Bad news from a person.
 
 MARCUS: Richard will panic. Series B.
 
-NOAH: Then we tell him first, before any rumor reaches him, and we give him Raymond's analysis instead of my feelings. Facts calm people down. If Richard hears this from a stranger at a conference, no analysis in the world will fix his trust.
+NOAH: Then we tell him first, before any rumor reaches him, and we give him Raymond's analysis instead of my feelings. Facts calm people down. If Richard hears this from a stranger at a conference, no analysis in the world will restore his trust.
 
 PRIYA: Raymond. One question. Should I be afraid?
 

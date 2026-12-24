@@ -95,7 +95,7 @@ AVA: Of course. Can I scan your badge? I'll send you training dates.
 
 MARIA: Scan it. Do you sell to nurse injectors?
 
-AVA: Only certified ones, doctor or nurse, it doesn't matter. Training comes first, because a filler is only as safe as the hands using it. So we teach the emergency steps before we ship a box.
+AVA: Only certified ones. Doctor or nurse, it doesn't matter. Training comes first, because a filler is only as safe as the hands using it. So we teach the emergency steps before we ship a box.
 
 MARIA: Finally. Someone who sells training first. Sign us up.
 
@@ -133,7 +133,7 @@ PIERCE: We've met. Years ago. You asked me about complications. I had none.
 
 NOAH: I remember. Thank you for that interview.
 
-PIERCE: I also remember praising a slogan. "Results that stay." Somebody told me later.
+PIERCE: I also remember praising a slogan. "Results that stay." Later I learned who wrote it.
 
 NOAH: Yes. I wrote it. At Halvern.
 
@@ -225,7 +225,7 @@ LEO: Two hundred eighty scans and forty-one A leads, and it's only three o'clock
 
 ZOE: Don't jinx it. Keep scanning.
 
-AVA: A doctor just asked if it works in lips. I said "not on our label."
+AVA: A doctor asked if it works in the lips. I said "not on our label."
 
 DEREK: And?
 
@@ -437,7 +437,7 @@ RACHEL: Make it eight. Leave room for the knives.
 
 노아: 기억해요. 그 인터뷰 감사했어요.
 
-피어스: 슬로건을 칭찬했던 것도 기억해요. "오래가는 결과." 나중에 누가 말해 주더군요.
+피어스: 슬로건을 칭찬했던 것도 기억해요. "오래가는 결과." 누가 썼는지 나중에 들었죠.
 
 노아: 네. 제가 썼어요. 할번에서.
 

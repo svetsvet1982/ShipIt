@@ -53,7 +53,7 @@ GRACE: Space rental, thirty-eight thousand. Booth build and graphics, forty-five
 
 ZOE: Shipping and customs, twenty-two. Travel and hotels, seventy. Translation, fifteen. Contingency, ten.
 
-MARCUS: Ten thousand contingency, for an international show? That's thin. In my experience, something always goes wrong overseas: a crate gets held at customs, a panel arrives cracked, a flight gets cancelled. Ten thousand covers one of those, not two.
+MARCUS: Ten thousand contingency, for an international show? That's thin. In my experience, something always goes wrong overseas: a crate gets held at customs, a panel arrives cracked, a flight gets canceled. Ten thousand covers one of those, not two.
 
 ZOE: Then I'll cut the coffee machine. Paris has cafés.
 
@@ -183,7 +183,7 @@ ZOE: "Could you say that again? Slowly?" And smile. Never pretend you understood
 
 ### 절정·전환 — 근무 순번과 박 대표의 전화
 
-ZOE: Rota. Three show days. Seven people. Two shifts a day.
+ZOE: Shift schedule. Three show days. Seven people. Two shifts a day.
 
 GRACE: Morning shift. Noah, Elena, Tasha. Afternoon shift. Zoe, Sofia, Priya. Marcus floats.
 
@@ -298,7 +298,7 @@ CLAIRE: Better. Explore, don't promise. I'm learning your language.
 | Shipping | Booth: sea freight, departs Dec 20 (6 wks) · Mannequins: air, **ATA Carnet** · backup heads in Marcus's suitcase (+ French letter) | Marcus |
 | Materials | First Ten Seconds card — FR & DE (medically reviewed, paid & disclosed) | Elena / Tasha |
 | Leads | Badge scanners · Doctors A/B/C · Distributors: **"Do you sell to non-medical injectors?" → yes = C** | Sofia |
-| Rota | AM: Noah, Elena, Tasha · PM: Zoe, Sofia, Priya · Marcus floats · Day 2: 6 distributor meetings (30 min each) | Grace |
+| Shift schedule | AM: Noah, Elena, Tasha · PM: Zoe, Sofia, Priya · Marcus floats · Day 2: 6 distributor meetings (30 min each) | Grace |
 | Pitch | *"In a nutshell, we make a filler you can dissolve quickly. And we sell it only to trained hands."* (18 sec) | All |
 
 ### ④ 긴 발화 분석

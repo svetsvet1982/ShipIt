@@ -177,13 +177,13 @@ NOAH: Because I wrote "Results that stay."
 
 ELENA: That's not a reason to trust you. That's a reason not to.
 
-NOAH: It means I know exactly what marketing hides, because I helped hide it. I know which risks go in small print, so I'll know where to look for them.
+NOAH: It means I know exactly what marketing hides, because I helped hide it. I know which risks go in the small print, so I'll know where to look for them.
 
 ELENA: Hmm. That's an honest answer. I'll give you that.
 
 ### 절정·전환 — Priya 등장
 
-PRIYA: Sorry I'm late. Traffic on Mopac was a nightmare.
+PRIYA: Sorry I'm late. Traffic on MoPac was a nightmare.
 
 NOAH: Dr. Ruiz, this is Priya Raman. The chemist.
 

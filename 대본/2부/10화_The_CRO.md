@@ -241,7 +241,7 @@ MARCUS: One point six million. In one meeting. Denise would be proud.
 
 NOAH: Grace, can I ask something? Why did you leave a big CRO for us?
 
-GRACE: Eight years of running other people's trials. They were good products, but I never really cared how they ended. I wanted one trial that actually mattered to me.
+GRACE: Eight years of running other people's trials. The products were good, but I never really cared how the trials ended. I wanted one trial that actually mattered to me.
 
 ELENA: Why does this one matter?
 

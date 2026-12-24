@@ -173,7 +173,7 @@ SOFIA: Five honest minutes, Javier, and I mean that as a compliment. You told us
 
 FEMKE: Femke de Vries. DermaLink. Netherlands. Your price. Four hundred twenty-five dollars?
 
-SOFIA: Good morning. Yes, in the U.S. Europe pricing isn't set yet.
+SOFIA: Good morning. Yes, in the U.S. European pricing isn't set yet.
 
 FEMKE: It's too high. Dutch clinics will not pay that. I'll be honest. Goodbye.
 
@@ -219,7 +219,7 @@ ZOE: Spain failed. Netherlands left. France, later. Dubai, after CE.
 
 NOAH: So the UK question is actually simple. Can Oliver become the only medical-only distributor in Britain, and mean it? If he can, he has the network we need. If he can't, eighteen hundred clinics won't matter, because our name will end up in the wrong hands.
 
-ELENA: Or will he say yes to us. And sell to beauticians quietly. Through another company.
+ELENA: Or he'll say yes to us. And sell to beauticians quietly. Through another company.
 
 SOFIA: Serial numbers would catch that. Every syringe, every clinic.
 

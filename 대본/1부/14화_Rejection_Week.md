@@ -107,7 +107,7 @@ NOAH: Four: "What stops Halvern from copying you?" I answered better this time.
 
 ELENA: And they still said no?
 
-NOAH: They said, 'Single-product risk.' If our one formula fails, the whole company fails, because we don't have a second product to fall back on. Too much depends on one formula.
+NOAH: They said, "Single-product risk." If our one formula fails, the whole company fails, because we don't have a second product to fall back on. Too much depends on one formula.
 
 PRIYA: That's… actually true.
 
@@ -217,7 +217,7 @@ NOAH: And I'll call every investor I know. Again.
 
 MARCUS: Including Elaine?
 
-NOAH: She said, 'Prove the one thing, then call me.' We haven't proven it. If I call her now with nothing new, I'm just another founder who doesn't listen.
+NOAH: She said, "Prove the one thing, then call me." We haven't proven it. If I call her now with nothing new, I'm just another founder who doesn't listen.
 
 ELENA: But things changed. Your CTO is free. You learned your numbers.
 

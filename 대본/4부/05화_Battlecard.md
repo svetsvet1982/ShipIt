@@ -59,7 +59,7 @@ ELENA: Correct data. But "lie" is a dangerous word. Say "misunderstanding."
 
 ZOE: Why does the misunderstanding sound logical? Explain it to a doctor.
 
-AVA: Because people hear 'dissolves faster' and think it means 'breaks down faster' on its own. It sounds logical, so nobody stops to check. I almost believed it myself, honestly.
+AVA: Because people hear "dissolves faster" and think it means "breaks down faster" on its own. It sounds logical, so nobody stops to check. I almost believed it myself, honestly.
 
 ELENA: And that's the key. FlexLink only responds to the enzyme. Not to time.
 
@@ -193,7 +193,7 @@ ZOE: Row one. Results, "equivalent." Based on our head-to-head trial.
 
 DIANE: Supported. Fine. But which product was the comparator?
 
-ELENA: Lumaderm Volume, and only Volume. Our trial compared us to that one product. So we always write 'Volume,' never just 'Lumaderm,' because the other products weren't in the study.
+ELENA: Lumaderm Volume, and only Volume. Our trial compared us to that one product. So we always write "Volume," never just "Lumaderm," because the other products weren't in the study.
 
 TYLER: What about Lumaderm Flex? Their new one. Kyle says it's better than ours.
 

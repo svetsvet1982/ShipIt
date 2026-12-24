@@ -195,7 +195,7 @@ ELENA: James, it's Elena. Humor us. Four conditions. Like a Dutch lawyer.
 
 JAMES: All right. One. Medical professionals only. Not in a slide deck. A board resolution.
 
-NOAH: Done. I'll take it to the board in May. Reese chairs the safety committee. She'll second it.
+NOAH: Done. I'll take it to the board in May. Reese chairs the safety committee. He'll second it.
 
 JAMES: Two. I keep one day a week at Sarah's clinic. Clinical work. Real patients, real nurses, real problems. If I stop injecting and only sit in meetings, I'll forget what nurses need within a year, and then I'm just another sales manager.
 

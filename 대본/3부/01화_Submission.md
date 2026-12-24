@@ -253,7 +253,7 @@ MARCUS: Eight minutes to spare. Mission accomplished.
 
 PRIYA: Now what happens?
 
-ELENA: First, a forty-five day filing review. They check if the file is complete.
+ELENA: First, a forty-five-day filing review. They check if the file is complete.
 
 GRACE: Then the real review. Officially, one hundred eighty days.
 

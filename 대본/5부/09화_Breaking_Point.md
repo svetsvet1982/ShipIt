@@ -95,7 +95,7 @@ NOAH: I said "no exceptions" to the principle. Not to every detail.
 
 ELENA: Carla Ramos didn't hear "principle." She heard "no exceptions."
 
-SOFIA: Can I say something? I care about Destiny. I also care about three hundred clinics' patients.
+SOFIA: Can I say something? I care about Destiny. I also care about the patients at three hundred clinics.
 
 MARCUS: And if Glow leaves, those patients get Flex. With Halvern's training. Not ours.
 
@@ -247,7 +247,7 @@ MARCUS: We need help. From outside. Someone who doesn't own any rules.
 
 NOAH: A lawyer? A board member?
 
-MARCUS: A coach. Denise's college roommate, Dr. Miriam Fischer. She works with founders, and with fighting families, which is basically what we are right now. In the army, when a unit stops talking, you bring in someone neutral before somebody gets hurt.
+MARCUS: A coach. Denise's college roommate, Dr. Miriam Fischer. She works with founders, and with fighting families, which is basically what we are right now. In the Army, when a unit stops talking, you bring in someone neutral before somebody gets hurt.
 
 PRIYA: A therapist for companies?
 
@@ -263,7 +263,7 @@ PRIYA: What does it say?
 
 NOAH: "I'm not quitting. But I'm not coming in tomorrow. The letter is written. It's not sent."
 
-MARCUS: "Not sent." That's the most hopeful thing anyone said today. Call Miriam.
+MARCUS: "Not sent." That's the most hopeful thing anyone has said today. Call Miriam.
 
 ---
 

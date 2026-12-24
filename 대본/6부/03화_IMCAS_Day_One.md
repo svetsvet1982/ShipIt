@@ -113,7 +113,7 @@ LAYLA: Good morning. Dr. Layla Al-Mansouri. Medical director. A clinic group in 
 
 NOAH: Good morning, Dr. Al-Mansouri. What brings you to the show?
 
-LAYLA: Safety. Our patients travel a lot. They get treated in many countries, wherever is cheap or fashionable, and then they come home to us. So we see the complications, and we're the ones who have to fix them.
+LAYLA: Safety. Our patients travel a lot. They get treated in many countries, wherever it's cheap or fashionable, and then they come home to us. So we see the complications, and we're the ones who have to fix them.
 
 NOAH: Let me walk you through our training program. It's the part we can share today.
 
@@ -177,7 +177,7 @@ SARAH: Honestly? I'm tired of fixing other people's work. Every single week, I d
 
 ELENA: Whose work?
 
-SARAH: Beauticians. A lash technician. Once, a hairdresser. My clients come from a beautician's kitchen.
+SARAH: Beauticians. A lash technician. Once, a hairdresser. Some of my patients come straight from a beautician's kitchen.
 
 TASHA: A kitchen. Like Houston.
 
@@ -480,7 +480,7 @@ TASHA: And drink water. Not wine. You promised.
 
 엘레나: 누가 한 걸요?
 
-세라: 미용사들. 속눈썹 기술자. 한번은 헤어 디자이너. 우리 손님들은 미용사 부엌에서 와요.
+세라: 미용사들. 속눈썹 기술자. 한번은 헤어 디자이너. 어떤 환자들은 미용사 부엌에서 곧장 와요.
 
 타샤: 부엌. 휴스턴처럼.
 

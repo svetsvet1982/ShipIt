@@ -111,7 +111,7 @@ LANG: I'll go first. Victor Lang, plastic surgeon. And yes, I advise Halvern.
 
 RACHEL: Thank you for disclosing, Victor. Go ahead.
 
-LANG: Your first number was three point one. Did the FDA catch you inflating?
+LANG: Your first number was three point one. Did the FDA catch you inflating it?
 
 ZOE: Here it comes.
 
@@ -167,7 +167,7 @@ MARIA: Then I'm in. My whole team.
 
 LANG: One more. Price. Three ninety-five is more than Lumaderm. Why should clinics pay?
 
-NOAH: Forty-five dollars more. That's real money. What's included in Lumaderm today?
+NOAH: Forty-five dollars more. That's real money. What's included with Lumaderm today?
 
 LANG: The product. It's a filler, not a cruise.
 
@@ -177,7 +177,7 @@ RACHEL: Answer, then stop. Noah, you're learning.
 
 LANG: Training and a kit. Sounds like a marketing stunt to me.
 
-RACHEL: Last question time is over. Noah, you had twenty seconds?
+RACHEL: Question time is over. Noah, you had twenty seconds?
 
 NOAH: I did. Dr. Lang just gave me the perfect introduction.
 
@@ -261,7 +261,7 @@ DEREK: Monday. Dallas. Six clinic visits. You're riding with me.
 
 NOAH: Me? Why?
 
-DEREK: Because CEOs who sell for one day stop making silly forecasts. You'll sit in waiting rooms, hear 'no' five times, and come back with much better numbers.
+DEREK: Because CEOs who sell for one day stop making silly forecasts. You'll sit in waiting rooms, hear "no" five times, and come back with much better numbers.
 
 ZOE: He's right. Bring comfortable shoes. And no smile.
 

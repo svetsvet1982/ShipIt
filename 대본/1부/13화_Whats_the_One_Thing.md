@@ -93,7 +93,7 @@ PRIYA: I… can't discuss the chemistry. Not yet.
 
 ELAINE: You can't? You're the CTO.
 
-PRIYA: I still work at Halvern, so I have to be careful. Our lawyer said, 'Business, not chemistry.' If I explain our formula in this room, Halvern could say it belongs to them.
+PRIYA: I still work at Halvern, so I have to be careful. Our lawyer said, "Business, not chemistry." If I explain our formula in this room, Halvern could say it belongs to them.
 
 ELAINE: Interesting. So your CTO can't talk about technology.
 

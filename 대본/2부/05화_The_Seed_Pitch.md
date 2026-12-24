@@ -115,7 +115,7 @@ NOAH: I have them. Appendix, slide fourteen.
 
 JORDAN: He does. I saw it last night.
 
-RICHARD: Good. You've learned your numbers. Elaine said you didn't, last fall.
+RICHARD: Good. You've learned your numbers. Elaine said you hadn't, last fall.
 
 NOAH: She was right. I spent a winter memorizing them.
 

@@ -103,7 +103,7 @@ AVA: Someone asks, "Why out loud if I'm alone?"
 
 TASHA: Because your voice tells your hands to move. When you say it out loud, it breaks the freeze, and if anyone is nearby, they hear you and come running.
 
-ELENA: A nurse told us she froze for ten seconds. That's why it's called this.
+ELENA: A nurse told us she froze for ten seconds. That's where the name comes from.
 
 TASHA: Step three. "Start the timer." Then flip the card. The protocol is on the back.
 
@@ -121,7 +121,7 @@ ELENA: Let's take a few questions. We'll answer the rest by email.
 
 ### 장면2 — 채팅 질의응답
 
-AVA: Most common. "Can I use Veyra Fill in lips?" Nine people asked.
+AVA: Most common. "Can I use Veyra Fill in the lips?" Nine people asked.
 
 ELENA: Not on our label. Smile lines only. Medical information will follow up in writing.
 

@@ -89,7 +89,7 @@ TASHA: In the lips. Which isn't even on our label.
 
 DIANE: Stop. Everyone. Our first obligation. Elena?
 
-ELENA: We report it to FDA. A serious injury involving our device. Within thirty days. I'll file in three.
+ELENA: We report it to the FDA. A serious injury involving our device. Within thirty days. I'll file in three.
 
 DIANE: Even though it was stolen? And misused?
 

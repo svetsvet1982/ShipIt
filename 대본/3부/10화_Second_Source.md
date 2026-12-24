@@ -125,7 +125,7 @@ PARK: Please. Coffee or green tea?
 
 MARCUS: Green tea, thank you. Grace will share what we need. Simply.
 
-GRACE: A second source. Same specs. Same quality. Qualified by FDA.
+GRACE: A second source. Same specs. Same quality. Qualified by the FDA.
 
 PARK: How many syringes per year?
 
@@ -139,7 +139,7 @@ SUJIN: Transfer, three months. Three validation batches, four months. Stability 
 
 GRACE: That's ten months in total. Then we still have to file the FDA supplement and wait for their review, so the real date is later than ten months.
 
-MARCUS: Our launch is in five months. So you're qualified after launch.
+MARCUS: Our launch is in five months. So you'd be qualified after launch.
 
 SUJIN: Yes. I cannot make it faster. Not honestly.
 

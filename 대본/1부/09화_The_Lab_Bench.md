@@ -185,7 +185,7 @@ PRIYA: Done: nothing. Next: nothing. Blocker: Halvern owns my brain until furthe
 
 ELENA: Priya, that sounds frustrating.
 
-PRIYA: It's torture. I can see the bench. I can't touch it. For four years this idea lived in my head, and now that it finally has a home, I'm not allowed in.
+PRIYA: It's torture. I can see the bench. I can't touch it. For four years this idea has lived in my head, and now that it finally has a home, I'm not allowed in.
 
 NOAH: Diane was very clear. Talk business, not chemistry.
 

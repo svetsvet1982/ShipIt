@@ -109,7 +109,7 @@ SOFIA: Your recall. Two hours. Most companies I've worked with would have taken 
 
 MARCUS: Two weeks is generous. Some take months.
 
-SOFIA: Exactly. I've spent twenty years sitting in doctors' offices explaining why my company was still 'investigating' a problem everyone could already see. I'm tired of defending slow companies. I'd rather sell for one that moves first.
+SOFIA: Exactly. I've spent twenty years sitting in doctors' offices explaining why my company was still "investigating" a problem everyone could already see. I'm tired of defending slow companies. I'd rather sell for one that moves first.
 
 NOAH: That's exactly why we move fast. Now, may we ask you some questions?
 
@@ -153,7 +153,7 @@ SOFIA: Some. On base. Less on equity. Equity is how I share your risk.
 
 NOAH: And anything that's not flexible?
 
-SOFIA: One thing. A non-starter. I hire and fire my own reps. Without approval from the CEO.
+SOFIA: One thing. I hire and fire my own reps. Without approval from the CEO. Anything less is a non-starter.
 
 NOAH: Without me?
 
@@ -207,7 +207,7 @@ NOAH: Sofia. A counteroffer. Base, two eighty-five. Bonus, forty percent. Your s
 
 SOFIA: Go on.
 
-NOAH: Equity, one and a quarter percent. Four-year vesting. One-year cliff. Plus a hundred-thousand signing bonus.
+NOAH: Equity, one and a quarter percent. Four-year vesting. One-year cliff. Plus a hundred-thousand-dollar signing bonus.
 
 SOFIA: Paid how?
 
@@ -215,7 +215,7 @@ MARCUS: Half on day one. Half after twelve months.
 
 SOFIA: And if the company is acquired? Before I vest?
 
-NOAH: Double-trigger acceleration. If you're acquired and let go, your shares vest.
+NOAH: Double-trigger acceleration. If the company is acquired and you're let go, your shares vest.
 
 SOFIA: Standard. Fair. And the title?
 
@@ -455,7 +455,7 @@ SOFIA: Not "Let's crush this quarter." Something better. You'll see.
 
 노아: 그럼 유연하지 않은 건요?
 
-소피아: 하나요. 협상 불가 조건. 영업 사원 채용과 해고는 제가 해요. CEO 승인 없이.
+소피아: 하나요. 영업 사원 채용과 해고는 제가 해요. CEO 승인 없이. 그게 안 되면 협상 불가예요.
 
 노아: 저 없이요?
 

@@ -187,7 +187,7 @@ PAUL: Closing price. Thirty-six fifty. Up thirty-five percent from the offer.
 
 BEN: Thirty-five… I'm not saying anything. Quietly.
 
-PAUL: Market capitalisation, about one point seven billion dollars.
+PAUL: Market capitalization, about one point seven billion dollars.
 
 PRIYA: One point seven. Tom offered one point four. Last June. In his office.
 

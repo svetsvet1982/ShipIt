@@ -61,7 +61,7 @@ ELENA: Remember the rules. Formal language. No jokes. And no marketing, Noah.
 
 NOAH: No marketing. Understood.
 
-ELENA: They already sent written feedback to our questions, so today is not a negotiation. We only clarify what they meant, and we make sure we understand it correctly before we leave the call.
+ELENA: They already sent written feedback on our questions, so today is not a negotiation. We only clarify what they meant, and we make sure we understand it correctly before we leave the call.
 
 PRIYA: And we write the meeting minutes. Not them.
 
@@ -169,7 +169,7 @@ MARCUS: We received the list. Could you clarify the timeline you'd expect?
 
 PARK: All four should be complete before you submit your IDE.
 
-MARCUS: Understood. We'll take that into our plan.
+MARCUS: Understood. We'll incorporate that into our plan.
 
 TRAN: One more comment. Your animal durability study was eight weeks.
 

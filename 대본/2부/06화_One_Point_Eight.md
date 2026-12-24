@@ -145,7 +145,7 @@ PRIYA: It tells us something. It doesn't prove anything. Big difference.
 
 ELENA: Can the formula help the enzyme spread faster?
 
-PRIYA: Maybe. Smaller particles have more surface, so the enzyme would have more places to work. But changing the formula means new stability tests, and I'd need months to test that properly.
+PRIYA: Maybe. Smaller particles have more surface area, so the enzyme would have more places to work. But changing the formula means new stability tests, and I'd need months to test that properly.
 
 MARCUS: We don't have months. We have twenty-seven days.
 
@@ -211,7 +211,7 @@ PRIYA: One. The average was one point eight. Below the target.
 
 ELENA: Two. Safety and durability were good. That matters.
 
-LEO: Three. The test dose was lower than real emergencies. Both products got it.
+LEO: Three. The test dose was lower than in real emergencies. Both products got it.
 
 MARCUS: Four. We propose a four-week test at an emergency dose, the same for both products. Dr. Holt says four weeks is realistic, so we're not asking for something we can't deliver.
 
@@ -249,7 +249,7 @@ NOAH: Safety was clean, with no serious reactions at all. Durability matched the
 
 RICHARD: Why do you think you missed it?
 
-NOAH: The enzyme dose was much lower than real emergencies. For both products.
+NOAH: The enzyme dose was much lower than in real emergencies. For both products.
 
 RICHARD: That sounds like an excuse.
 

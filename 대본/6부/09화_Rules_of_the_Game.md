@@ -99,7 +99,7 @@ IMOGEN: If it mentions Veyra, it's an ad. If it only teaches safety, it's educat
 
 ZOE: So two versions. One with our name. One without.
 
-IMOGEN: Exactly. The one without our name can go everywhere. Schools, even. The other one, carefully.
+IMOGEN: Exactly. The one without your name can go everywhere. Schools, even. The other one, carefully.
 
 ZOE: Third. Spring promotion. "Twenty percent off your first Veyra treatment. This month only."
 
@@ -117,7 +117,7 @@ NINA: Only for Recover skincare. Never for treatments. Zoe fought for that.
 
 ANNELIES: Good instinct. But in Germany, even that may look like an incentive. Remove points there.
 
-ZOE: So let me summarise. Slogan stays. Photos, UK only. Brooke, age-gated. No discounts. No points in Germany. In America, we could say almost anything that was true. Here, being true is only the beginning. We can't make half our claims here.
+ZOE: So let me summarize. Slogan stays. Photos, UK only. Brooke, age-gated. No discounts. No points in Germany. In America, we could say almost anything that was true. Here, being true is only the beginning. We can't make half our claims here.
 
 ### 장면2 — 무엇을 수집하고, 어디에 두는가
 

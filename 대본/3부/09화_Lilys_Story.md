@@ -219,7 +219,7 @@ MARCO: You people are strange. And I like it.
 
 JENNA: It's honest. Doctors will see themselves, not a victim, and that's a much stronger feeling. Nobody wants to imagine a disaster. Everybody wants to feel like the professional who's ready.
 
-ELENA: And no patient was used to sell. I can live with that.
+ELENA: And no patient is used to sell the product. I can live with that.
 
 MARCO: Timeline? When do you need it?
 

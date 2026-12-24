@@ -125,7 +125,7 @@ ELENA: James, why no? We agreed on price, territory, volumes, everything except 
 
 JAMES: Because point five is his business. How much of his revenue comes from beauticians?
 
-SOFIA: Fiona said sixty percent of the market. She didn't say their revenue.
+SOFIA: Fiona said sixty percent of the market. She didn't mention their revenue.
 
 JAMES: About the same, I'd guess. Maybe more. His reps see beauticians every morning.
 

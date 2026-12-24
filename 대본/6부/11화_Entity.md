@@ -117,7 +117,7 @@ PAUL: So the US pays for training? Through a service agreement?
 
 LAUREN: Or the transfer price drops to cover it. Either works. Both need documents.
 
-DIANE: Documents. My favourite word. Right after "writing."
+DIANE: Documents. My favorite word. Right after "writing."
 
 ### 장면2 — 부가세와 은행
 

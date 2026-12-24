@@ -117,7 +117,7 @@ DIANE: Even then. Something might be happening that you don't know about. I'd kn
 
 TASHA: That's the card. First second: "Ask Diane."
 
-LEO: Can I add something from the lab? When we test a syringe, we don't trust the person who made it, we trust the record. Trading rules work the same way. They protect honest people, because they make honesty provable. That's not bureaucracy. That's how you stay clean.
+LEO: Can I add something from the lab? When we test a syringe, we don't trust the person who made it; we trust the record. Trading rules work the same way. They protect honest people, because they make honesty provable. That's not bureaucracy. That's how you stay clean.
 
 ### 장면2 — 오후 2시, 내부자 거래 교육
 

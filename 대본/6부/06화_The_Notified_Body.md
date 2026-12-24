@@ -177,7 +177,7 @@ ELENA: A five-year post-approval study in the U.S. And a voluntary registry. Eve
 
 VOGEL: Voluntary? Nobody required it?
 
-ELENA: Nobody. Our label says the clinical benefit isn't established, and I don't like that sentence. We could wait for someone to prove it for us, or we could collect the data ourselves. We want to know if it is, even if the answer is no.
+ELENA: Nobody. Our label says the clinical benefit isn't established, and I don't like that sentence. We could wait for someone to prove it for us, or we could collect the data ourselves. We want to know whether the benefit is real, even if the answer is no.
 
 VOGEL: …That is unusual. Most companies collect data to prove they're right. You collect it to find out.
 
@@ -478,7 +478,7 @@ EU에서 의료기기를 팔려면 **인증기관(notified body)**의 심사를 
 
 포겔: 자발적이요? 아무도 요구하지 않았는데?
 
-엘레나: 아무도요. 우리 라벨엔 임상적 이점이 입증되지 않았다고 돼 있는데, 전 그 문장이 싫어요. 누가 대신 증명해 주길 기다릴 수도 있고, 우리가 직접 데이터를 모을 수도 있죠. 입증되는지 알고 싶어요. 답이 '아니요'라도요.
+엘레나: 아무도요. 우리 라벨엔 임상적 이점이 입증되지 않았다고 돼 있는데, 전 그 문장이 싫어요. 누가 대신 증명해 주길 기다릴 수도 있고, 우리가 직접 데이터를 모을 수도 있죠. 그 이점이 진짜인지 알고 싶어요. 답이 '아니요'라도요.
 
 포겔: …특이하네요. 대부분 회사는 자기가 옳다는 걸 증명하려고 데이터를 모아요. 당신들은 알아내려고 모으고요.
 

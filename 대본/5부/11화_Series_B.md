@@ -81,7 +81,7 @@ MARCUS: Slide four. The lawsuit. Before you ask.
 
 NOAH: Halvern sued us in Delaware last week. Patent infringement. We expected it.
 
-MARCUS: Our response has two parts, and I'll keep it simple. First, we don't infringe their narrow claim, because that claim covers something narrower than what we make. Second, their broad claim is invalid, which means it should never have been granted in the first place.
+MARCUS: Our response has two parts, and I'll keep it simple. First, we don't infringe their narrow claim, because that claim covers a different crosslinker from the one we use. Second, their broad claim is invalid, which means it should never have been granted in the first place.
 
 RAFAEL: Invalid why?
 
@@ -165,7 +165,7 @@ ELENA: So yes. We nearly broke. Here's what we built. And the letter is still in
 
 OWEN: Why keep it?
 
-ELENA: Because a company this size should have someone who can say no, and mean it. We're growing fast, and fast companies make mistakes. First, do no harm. That rule only works if someone in the building has the power to stop things before patients pay for it.
+ELENA: Because a company this size should have someone who can say no, and mean it. We're growing fast, and fast companies make mistakes. First, do no harm. That rule only works if someone in the building has the power to stop things before patients pay the price.
 
 RAFAEL: …That's the most honest answer I've heard in a pitch this year.
 
@@ -387,7 +387,7 @@ PRIYA: Three weeks. Then I'd better finish scanning my mother's garage.
 
 노아: 할번이 지난주 델라웨어에서 우릴 소송했어요. 특허 침해. 예상했어요.
 
-마커스: 우리 대응은 두 부분이고, 간단히 말할게요. 첫째, 그쪽 좁은 청구항은 침해하지 않아요. 그 청구항은 우리가 만드는 것보다 좁은 걸 다루니까요. 둘째, 넓은 청구항은 무효예요. 애초에 승인되지 말았어야 했다는 뜻이죠.
+마커스: 우리 대응은 두 부분이고, 간단히 말할게요. 첫째, 그쪽 좁은 청구항은 침해하지 않아요. 그 청구항은 우리가 쓰는 것과 다른 가교제를 다루니까요. 둘째, 넓은 청구항은 무효예요. 애초에 승인되지 말았어야 했다는 뜻이죠.
 
 라파엘: 왜 무효예요?
 

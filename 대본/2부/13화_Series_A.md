@@ -113,7 +113,7 @@ PRIYA: Sixty million. That's almost three times our seed valuation.
 
 ELENA: And a two-times participating preference. And two board seats. And forty-eight hours.
 
-MARCUS: That's called an exploding offer. It's designed to stop you from shopping around, because if you can't compare offers, you can't negotiate. In the army, we'd call that controlling the terrain.
+MARCUS: That's called an exploding offer. It's designed to stop you from shopping around, because if you can't compare offers, you can't negotiate. In the Army, we'd call that controlling the terrain.
 
 NOAH: It's still the biggest number.
 

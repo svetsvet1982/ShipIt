@@ -89,7 +89,7 @@ DEREK: Split between sixteen people?
 
 SOFIA: Not equally. Fairly. There's a difference. Grace built the model.
 
-GRACE: Every territory has a potential score. Three factors. How many injectors could be certified.
+GRACE: Every territory has a potential score. Three factors. First, how many injectors could be certified.
 
 SOFIA: Second, nearby dermatology practices. Third, how strong Flex already is there.
 
@@ -393,7 +393,7 @@ SOFIA: Two weeks. Derek leads. I'll be in the room. And I'll bring the cold pizz
 
 소피아: 똑같이가 아니라. 공정하게. 차이가 있어요. 모델은 그레이스가 만들었어요.
 
-그레이스: 모든 지역엔 잠재력 점수가 있어요. 세 가지 요소. 인증 가능한 시술자가 몇 명인지.
+그레이스: 모든 지역엔 잠재력 점수가 있어요. 세 가지 요소. 첫째, 인증 가능한 시술자가 몇 명인지.
 
 소피아: 둘째, 근처 피부과 수. 셋째, 그곳에서 플렉스가 이미 얼마나 강한지.
 

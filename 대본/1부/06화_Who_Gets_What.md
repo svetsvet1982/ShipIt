@@ -115,7 +115,7 @@ ELENA: And Marcus told you about the autoclave. Before anyone else.
 
 NOAH: So past contribution is pretty balanced.
 
-PRIYA: Between you and me, it's balanced. Fifty-fifty.
+PRIYA: Between the two of us, it's balanced. Fifty-fifty.
 
 NOAH: Okay. I can see that.
 

@@ -239,7 +239,7 @@ NOAH: Klaus agreed: three years, with performance targets, as long as we bring G
 
 MARCUS: Good. Now look at the board. Every flight. Red.
 
-NOAH: "Cancelled." All of them?
+NOAH: "Canceled." All of them?
 
 MARCUS: French air traffic controllers. A strike. Two days. I read it this morning.
 

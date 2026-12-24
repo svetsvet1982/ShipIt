@@ -73,7 +73,7 @@ NOAH: How long does that take?
 
 KEVIN: Usually four to six months. Three test batches before we make anything real.
 
-PRIYA: And to be honest, our recipe isn't final yet. We're still fixing extrusion, the gel is too stiff for the needle, so anything we teach you today might change next month.
+PRIYA: And to be honest, our recipe isn't final yet. We're still fixing extrusion—the gel is too stiff for the needle—so anything we teach you today might change next month.
 
 KEVIN: Honest. I appreciate that. Many startups pretend everything is ready.
 
@@ -89,7 +89,7 @@ KEVIN: I'll send a formal quote. But ballpark, tech transfer is around three hun
 
 NOAH: Three hundred thousand. Okay.
 
-KEVIN: And clinical syringes, around fifty dollars each. Commercial prices are lower, later.
+KEVIN: And clinical syringes, around fifty dollars each. Commercial prices will be lower, later.
 
 PRIYA: Fifty dollars a syringe. For three thousand syringes.
 
@@ -137,7 +137,7 @@ MARCUS: Then you and I will get along.
 
 SANDRA: Could you walk us through your sterilization plan? Before the tour?
 
-PRIYA: We autoclave after filling. Terminal sterilization. Our gel keeps ninety-six percent strength.
+PRIYA: We autoclave after filling. Terminal sterilization. Our gel keeps ninety-six percent of its strength.
 
 SANDRA: How many batches have you tested?
 

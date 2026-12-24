@@ -103,7 +103,7 @@ DEREK: And the second?
 
 HADDAD: Second, patients ask for Lumaderm by name. Halvern spends millions on TV, so they walk in already sold. I'd have to explain your product in every single consultation.
 
-DEREK: So the question is cost of switching. And patient demand.
+DEREK: So the question is the cost of switching. And patient demand.
 
 HADDAD: Exactly. Not your science. I believe your science.
 

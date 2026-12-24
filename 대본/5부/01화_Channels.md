@@ -179,7 +179,7 @@ DEREK: It was a negotiation tactic. Classic. "Someone else wants me."
 
 MARCUS: Tasha, your view on distributors?
 
-TASHA: If they can't promise training before the first order, they break our rule one on day one. And they can't promise it, because their reps check licenses, not hands. A distributor ships boxes. We need someone who checks the person holding the needle.
+TASHA: If they can't promise training before the first order, they break our rule number one on day one. And they can't promise it, because their reps check licenses, not hands. A distributor ships boxes. We need someone who checks the person holding the needle.
 
 ### 절정·전환 — 기준과 결정
 

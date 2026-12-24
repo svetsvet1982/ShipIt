@@ -211,7 +211,7 @@ NOAH: We believe it's right, and we accept that it's slow. We chose to sell only
 
 RUTH: "And Line C? I predicted execution risk. Was I right?"
 
-NOAH: You were. The first batch moves three months. To the second quarter of next year. Marisol will explain why.
+NOAH: You were. The first batch slips three months. To the second quarter of next year. Marisol will explain why.
 
 RUTH: Stop. "You were." You just told an analyst she was right. On a public call.
 

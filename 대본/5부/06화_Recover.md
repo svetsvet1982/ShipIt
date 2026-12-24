@@ -99,7 +99,7 @@ MARCUS: Numbers. Cost and price.
 
 ZOE: Cost, nine dollars. Including packaging. Retail price, sixty-eight dollars. Thirty milliliters.
 
-MARCUS: Nine to sixty-eight. In clinics, we sell to them at thirty-four, and they sell at sixty-eight. That's healthy on both sides. But before we scale, I want a backup plan if Lumen Labs ever stops. Two is one, one is none.
+MARCUS: Nine to sixty-eight. We sell to clinics at thirty-four, and they sell at sixty-eight. That's healthy on both sides. But before we scale, I want a backup plan in case Lumen Labs ever stops supplying us. Two is one, one is none.
 
 SOFIA: Fifty percent margin for clinics. That's standard for skincare. Glow will like it.
 
@@ -403,7 +403,7 @@ AVA: Stop selling? Everything?
 
 조이: 원가 9달러. 포장 포함. 소비자가 68달러. 30밀리리터.
 
-마커스: 9달러에서 68달러. 병원엔 34달러에 팔고, 병원은 68달러에 팔고. 양쪽 다 건강한 구조야. 하지만 규모를 키우기 전에, 루멘 랩스가 멈출 경우의 대비책이 필요해. 둘은 하나고, 하나는 없는 거야.
+마커스: 9달러에서 68달러. 병원엔 34달러에 팔고, 병원은 68달러에 팔고. 양쪽 다 건강한 구조야. 하지만 규모를 키우기 전에, 루멘 랩스가 공급을 멈출 경우의 대비책이 필요해. 둘은 하나고, 하나는 없는 거야.
 
 소피아: 병원에 50% 마진. 스킨케어 표준이에요. 글로우가 좋아할 거예요.
 

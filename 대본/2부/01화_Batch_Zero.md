@@ -59,7 +59,7 @@ NOAH: I like it. Batch Zero. Day one, again.
 
 ELENA: What did you change from the thesis recipe?
 
-PRIYA: The autoclave weakened the gel by twenty-eight percent, remember? That was the ghost from my thesis. So this time I made the gel stronger from the start, so the heat can't break it.
+PRIYA: The autoclave weakened the gel by twenty-eight percent, remember? That was the ghost from my thesis. This time I made the gel stronger from the start, so the heat can't break it.
 
 MARCUS: Stronger how?
 

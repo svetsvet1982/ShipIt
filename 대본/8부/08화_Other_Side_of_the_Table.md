@@ -191,7 +191,7 @@ PAUL: We're mid-campaign with an activist. Pike will say we buy toys while cutti
 
 NOAH: Then we explain it in his language. Contour reduces complications, which reduces training repeats, insurance costs, and rescue kits. And licensing revenue comes from competitors. It's the most Pike-friendly thing we could buy, and it also happens to be right.
 
-PAUL: You've been practising that.
+PAUL: You've been practicing that.
 
 NOAH: Since the café. On a napkin.
 

@@ -173,7 +173,7 @@ MEGAN: I'm not a lawyer, Noah. I can't give you legal advice.
 
 NOAH: Of course. Sorry. I shouldn't have asked you that.
 
-MEGAN: It's okay. Off the record? Get your own lawyer, and do it soon. Contracts like this are written to protect the company, not you, so someone should read it on your side.
+MEGAN: It's okay. Off the record? Get your own lawyer, and do it soon. Contracts like this are written to protect the company, not you, so someone on your side should read it.
 
 NOAH: That's the second time I've heard that this week.
 

@@ -33,7 +33,7 @@ MAYA: I know. That's why I couldn't sleep. Our clinics were in Austin and San An
 
 PRIYA: Why does accuracy drop? Is it the ultrasound or the camera?
 
-MAYA: The camera. It aligns the ultrasound using surface landmarks, trained mostly on lighter skin. Alignment fails, not ultrasound.
+MAYA: The camera. It aligns the ultrasound using surface landmarks, trained mostly on lighter skin. Alignment fails, not the ultrasound.
 
 NOAH: Why wasn't it on page one of your deck?
 
@@ -103,7 +103,7 @@ NOAH: Then let's find an answer the board will understand. After we hear from Ma
 
 DIANE: Separately. And I'll be in both rooms. Taking notes.
 
-ELENA: Can I be in Theo's room? I've had to ask hard questions to people who made mistakes.
+ELENA: Can I be in Theo's room? I've had to ask hard questions of people who made mistakes.
 
 NOAH: You and Diane. I'll take Maya.
 
@@ -145,7 +145,7 @@ THEO: …The day I removed them.
 
 DIANE: Please explain. Take your time. I'm writing everything down.
 
-THEO: Two years ago, we had a demo for our seed investors in three days. The accuracy was eighty-six percent, and I knew they wanted ninety. The darker-skin scans were harder to align, so I labelled them as poor quality and removed them. I told myself it was cleaning. It was hiding.
+THEO: Two years ago, we had a demo for our seed investors in three days. The accuracy was eighty-six percent, and I knew they wanted ninety. The darker-skin scans were harder to align, so I labeled them as poor quality and removed them. I told myself it was cleaning. It was hiding.
 
 ELENA: Did Maya know?
 

@@ -121,7 +121,7 @@ TARA: Review rights. Fine. Facts only, not her voice. Put that in the contract.
 
 ### 장면2 — "Ask if they're Ready" 촬영
 
-ZOE: Afternoon. Studio. Brooke, meet Keisha. Nurse practitioner. Veyra faculty.
+ZOE: Afternoon. Studio. Brooke, meet Keisha. Nurse practitioner. Veyra Faculty.
 
 KEISHA: Hi, Brooke. My nieces follow you. They think I'm cool now.
 

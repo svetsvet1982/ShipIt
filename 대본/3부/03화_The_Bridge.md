@@ -139,7 +139,7 @@ HANNAH: We rarely use it. It's there for real disasters.
 
 DIANE: "Rarely" isn't in the contract. Only the words are in the contract.
 
-NOAH: Hannah, I'll be direct, because I think you'd prefer that. The MAC clause is a deal-breaker for us. We can't build a company while someone can pull the floor away anytime.
+NOAH: Hannah, I'll be direct, because I think you'd prefer that. The MAC clause is a deal-breaker for us. We can't build a company while someone can pull the rug out from under us anytime.
 
 HANNAH: A deal-breaker? Without it, I have no protection.
 
@@ -301,16 +301,16 @@ NOAH: There will be. The FDA, Elaine. We just need to convince the FDA.
 
 ### ④ 긴 발화 분석
 
-> **NOAH (장면2):** "Hannah, I'll be direct, because I think you'd prefer that. The MAC clause is a deal-breaker for us. We can't build a company while someone can pull the floor away anytime."
+> **NOAH (장면2):** "Hannah, I'll be direct, because I think you'd prefer that. The MAC clause is a deal-breaker for us. We can't build a company while someone can pull the rug out from under us anytime."
 
 | 구조 | 영어 | 기능 |
 |---|---|---|
 | ① 예고(직설 선언) | Hannah, I'll be direct, because I think you'd prefer that. | 강한 말을 하기 전에 상대를 존중하며 쿠션 깔기 |
 | ② 입장(결렬 조건) | The MAC clause is a deal-breaker for us. | 받아들일 수 없는 조건을 한 문장으로 분명히 |
-| ③ 이유(비유) | We can't build a company while someone can pull the floor away anytime. | 왜 안 되는지 그림처럼 떠오르는 비유로 설명 |
+| ③ 이유(비유) | We can't build a company while someone can pull the rug out from under us anytime. | 왜 안 되는지 그림처럼 떠오르는 비유로 설명 |
 
 **활용 패턴:** I'll be direct, because… → X is a deal-breaker for us. → We can't ___ while ___.
-**연결 표현:** I'll be direct(직설적으로 말할게요) · a deal-breaker(협상 결렬 조건) · pull the floor away(발밑을 빼 버리다)
+**연결 표현:** I'll be direct(직설적으로 말할게요) · a deal-breaker(협상 결렬 조건) · pull the rug out from under us(발밑을 빼 버리다)
 **연습:** 거래처가 일방적 계약 해지 조항을 요구할 때, 같은 구조로 거절 의사를 30단어 안팎으로 밝혀 보기.
 
 ---
