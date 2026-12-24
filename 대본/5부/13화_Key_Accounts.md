@@ -75,7 +75,7 @@ WADE: I remember both. My nurse Tanya had one. She didn't freeze. Not for a seco
 
 AVA: Average time to first action, three seconds. Both patients fully recovered.
 
-ELENA: Elena here, on video. Dr. Wade, I want to say something clearly. Three seconds is your team's result, not our product's. A product can't react to a warning sign. A nurse who has practiced can, and Tanya clearly had.
+ELENA: Elena here, on video. Dr. Wade, I want to say something clearly. Three seconds is your team's result, not our product's. A product can't react to a warning sign. A nurse who has practiced can, and Tanya clearly has.
 
 WADE: Training helped. The card helped. I'll take credit for the nurses.
 
@@ -97,7 +97,7 @@ AVA: One more slide, Dr. Lee. It's about you.
 
 LEE: About me?
 
-AVA: Your patient satisfaction scores, from the app. They're the highest in your group, at ninety-four percent. Patients rate their experience there, and yours are consistently the best. I thought you should see that before we talk about anything else.
+AVA: Your patient satisfaction scores, from the app. They're the highest in your group, at ninety-four percent. Patients rate every visit, and yours are consistently the best. I thought you should see that before we talk about anything else.
 
 LEE: …I didn't know that.
 
@@ -399,7 +399,7 @@ SOFIA: Ingrid reads everything twice. Then we'd better write it once. Correctly.
 
 리: 나에 관한 거라고요?
 
-에이바: 선생님의 환자 만족도 점수예요, 앱에서 나온. 그룹에서 가장 높아요. 94%. 환자들이 거기서 경험을 평가하는데, 선생님 점수가 꾸준히 최고예요. 다른 얘기를 하기 전에 이걸 보셔야 한다고 생각했어요.
+에이바: 선생님의 환자 만족도 점수예요, 앱에서 나온. 그룹에서 가장 높아요. 94%. 환자들이 방문할 때마다 평가하는데, 선생님 점수가 꾸준히 최고예요. 다른 얘기를 하기 전에 이걸 보셔야 한다고 생각했어요.
 
 리: …몰랐네요.
 

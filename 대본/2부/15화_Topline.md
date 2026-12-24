@@ -51,7 +51,7 @@ NOAH: Please. We're ready. I think.
 
 NOVAK: First, the primary endpoint. Responder rate at six months.
 
-ELENA: Patients who improved at least one point. Blinded evaluators.
+ELENA: Patients who improved by at least one point. Blinded evaluators.
 
 NOVAK: Lumaderm Volume: eighty percent. Veyra Fill: eighty-two percent.
 
@@ -229,7 +229,7 @@ GRACE: I remember. We almost ran out of trial product.
 
 MARCUS: We were lucky. The trial was ending. Next time, we won't be.
 
-ELENA: And after approval, one manufacturer means one storm away from zero sales.
+ELENA: And after approval, one manufacturer means we're one storm away from zero sales.
 
 NOAH: Two is one, one is none.
 

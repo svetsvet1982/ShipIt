@@ -127,7 +127,7 @@ INGRID: Show me the pilot results. Not the story. The data.
 
 ELENA: Thirty locations. Ninety days. Time to first action dropped seventy-eight percent.
 
-SOFIA: And reported complications went up. Three times.
+SOFIA: And reported complications went up. Threefold.
 
 RICHARD: Up? That sounds bad.
 
