@@ -77,7 +77,7 @@ MARCO: Fair. It's in the middle for a reason. Now. Concept three.
 
 JENNA: "Her Story." Thirty seconds. Black screen. One voice.
 
-MARCO: We use the panel recording. Your sister's words. "I wasn't careless."
+MARCO: We use the panel recording. Your sister's words. "My injector was already careless."
 
 JENNA: Then her face. The scar. Then the logo she drew. On a napkin.
 
@@ -377,7 +377,7 @@ GRACE: Rules for not embarrassing her. Business is rule number nine.
 
 제나: "그녀의 이야기." 30초. 검은 화면. 목소리 하나.
 
-마르코: 패널 녹화를 써요. 동생분의 말. "저는 부주의하지 않았어요."
+마르코: 패널 녹화를 써요. 동생분의 말. "제 시술자는 이미 부주의했어요."
 
 제나: 그다음 얼굴. 흉터. 그리고 그녀가 냅킨에 그린 로고.
 

@@ -9,7 +9,7 @@
 > - 비즈니스 스킬: 규제 준수 검토, 마케팅 현지화, 개인정보 처리 근거 설명, 우선순위로 출시 범위 줄이기
 > - 난이도: B2+ · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내 + 긴 턴 10~15회(30~60단어).
-> - 복선 설치: **광고 검토 결과 — "The filler you can take back.": 문구 유지, 단 근거(효소 용해 3.1배)는 CE 기술 문서와 같은 수치·범위로만 / 독일: 비포·애프터 사진 대중 광고 불가(필러 시술을 성형 수술처럼 취급) / 영국: 18세 미만 겨냥 금지, 기간 한정 할인 금지, 인플루언서 #ad 표시 / Brooke 캠페인: 영국 팔로워 31%가 18세 미만 → 연령 제한 필요 / Veyra Circle 포인트: 독일에서 제외** · **GDPR — 건강 정보 = 특수 범주, 명시적 동의 / 일련번호 스캔은 법적 의무(MDR 추적성) 근거 / 데이터 소재지: 미국 서버 → EU 프랑크푸르트 리전으로 이전(Nina, 10주) / EU 대리인·DPO·영향평가(DPIA)** · **스캔엔 환자 이름이 필요 없다 — 일련번호·클리닉·날짜만(가명화)** · Annelies "Finally, an American company that did something right."(옵트인) · **결정: 영국 출시 = 의료인 대상 + 일련번호 스캔만, 환자 앱은 4분기** · Zoe 반발 → "Scans protect patients. The app protects our campaign." · Noah 영국 지사장 면접 다음 주, James는 "면접 질문만" 돕기로 · Claire 저녁 약속 → 오후 7시 런던 통화로 또 늦음(→14화)
+> - 복선 설치: **광고 검토 결과 — "The filler you can take back.": 문구 유지, 단 근거(효소 용해 2.8배)는 CE 기술 문서와 같은 수치·범위로만 / 독일: 비포·애프터 사진 대중 광고 불가(필러 시술을 성형 수술처럼 취급) / 영국: 18세 미만 겨냥 금지, 기간 한정 할인 금지, 인플루언서 #ad 표시 / Brooke 캠페인: 영국 팔로워 31%가 18세 미만 → 연령 제한 필요 / Veyra Circle 포인트: 독일에서 제외** · **GDPR — 건강 정보 = 특수 범주, 명시적 동의 / 일련번호 스캔은 법적 의무(MDR 추적성) 근거 / 데이터 소재지: 미국 서버 → EU 프랑크푸르트 리전으로 이전(Nina, 10주) / EU 대리인·DPO·영향평가(DPIA)** · **스캔엔 환자 이름이 필요 없다 — 일련번호·클리닉·날짜만(가명화)** · Annelies "Finally, an American company that did something right."(옵트인) · **결정: 영국 출시 = 의료인 대상 + 일련번호 스캔만, 환자 앱은 4분기** · Zoe 반발 → "Scans protect patients. The app protects our campaign." · Noah 영국 지사장 면접 다음 주, James는 "면접 질문만" 돕기로 · Claire 저녁 약속 → 오후 7시 런던 통화로 또 늦음(→14화)
 
 ---
 
@@ -55,7 +55,7 @@ ZOE: Please don't kill it. Everyone in America knows it.
 
 IMOGEN: I won't kill it. But "take back" is a claim. What exactly can you prove?
 
-ELENA: That it dissolves with hyaluronidase three point one times faster than leading fillers. In our clinical data.
+ELENA: That it dissolves with hyaluronidase two point eight times faster than the comparator. In our blinded clinical data.
 
 ANNELIES: And is that number in your CE technical documentation? The same number? The same conditions?
 
@@ -65,7 +65,7 @@ ANNELIES: Good. Then the slogan stays. But every ad must point to that claim. Ne
 
 ZOE: Never stronger. Okay. What about "three times faster"? We round it.
 
-ANNELIES: Rounding down is fine. Three point one becomes three. Rounding up is a lawsuit.
+ANNELIES: Rounding up is a lawsuit. Two point eight is not three. Say "almost three times," or say the real number.
 
 ZOE: Noted. Next slide. Linda's before-and-after photos. Our best-performing ad. Ever.
 
@@ -291,7 +291,7 @@ NOAH: I'm going. I'm going. Tell London I'm in a very interesting meeting.
 
 | Item | US | UK | Germany | Action |
 |---|---|---|---|---|
-| Slogan "The filler you can take back" | ✅ | ✅ (claim = CE data, never stronger) | ✅ (same) | Footnote 3.1× → "3×" (round down only) |
+| Slogan "The filler you can take back" | ✅ | ✅ (claim = CE data, never stronger) | ✅ (same) | Footnote 2.8× → "almost 3×" (never round up) |
 | Before-and-after photos (public) | ✅ | ✅ No retouching / filters | ❌ Banned | UK only |
 | Influencer (Brooke Kendall) | ✅ | ⚠️ 31% under 18 → age-gate, "Ad" first | ⚠️ Review | Age restrictions + labels |
 | "20% off, this month only" | ⚠️ | ❌ Time-limited pressure | ❌ | Remove everywhere |
@@ -363,7 +363,7 @@ NOAH: I'm going. I'm going. Tell London I'm in a very interesting meeting.
 
 이머전: 안 죽여요. 하지만 "되돌린다"는 건 주장이에요. 정확히 무엇을 증명할 수 있죠?
 
-엘레나: 히알루로니다아제로 주요 필러보다 3.1배 빠르게 녹는다는 거요. 우리 임상 데이터에서.
+엘레나: 히알루로니다아제로 비교 필러보다 2.8배 빠르게 녹는다는 거요. 우리 눈가림 임상 데이터에서.
 
 아넬리스: 그 수치가 CE 기술 문서에 있나요? 같은 수치? 같은 조건?
 
@@ -373,7 +373,7 @@ NOAH: I'm going. I'm going. Tell London I'm in a very interesting meeting.
 
 조이: 절대 더 강하게는 안 된다. 좋아요. "3배 빠르다"는요? 반올림하거든요.
 
-아넬리스: 내림은 괜찮아요. 3.1이 3이 되는 건. 올림은 소송이에요.
+아넬리스: 올림은 소송이에요. 2.8은 3이 아니에요. "거의 3배"라고 하거나 실제 숫자를 말하세요.
 
 조이: 알겠어요. 다음 슬라이드. 린다의 비포·애프터 사진. 우리 최고 성과 광고예요. 역대.
 

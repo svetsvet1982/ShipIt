@@ -31,7 +31,7 @@ ELENA: Training. Of course it's training.
 
 RUTH: Second, allow sales to licensed aestheticians in Asia. "To unlock volume."
 
-ELENA: Aestheticians. Two weeks after a salon in Vietnam put permanent plastic in a woman's face.
+ELENA: Aestheticians. Four months after a salon in Vietnam put permanent plastic in a woman's face.
 
 RUTH: Third, three seats on the board. If not, they'll nominate their own directors at the annual meeting in May.
 
@@ -151,7 +151,7 @@ PAUL: A target, in our next earnings call. Thirty percent next year. More the ye
 
 PIKE: And Asia? Licensed aestheticians are legal in several markets. You're leaving volume on the table.
 
-NOAH: Two weeks ago, a woman in Ho Chi Minh City had a filler injected at a salon. She was told it was Veyra. It wasn't, and no enzyme in the world can take it out of her face. That's the volume on the table, Mr. Pike, and I'm leaving it there.
+NOAH: Four months ago, a woman in Ho Chi Minh City had a filler injected at a salon. She was told it was Veyra. It wasn't, and no enzyme in the world can take it out of her face. That's the volume on the table, Mr. Pike, and I'm leaving it there.
 
 PIKE: That was a counterfeit. Not an aesthetician problem.
 
@@ -331,7 +331,7 @@ NOAH: A café. For the first time in my life, I'm the one buying the coffee.
 
 루스: 둘째, 아시아에서 면허 미용사에게 판매 허용. "물량을 열기 위해."
 
-엘레나: 미용사. 베트남 미용실이 한 여성의 얼굴에 영구 플라스틱을 넣은 지 2주 만에.
+엘레나: 미용사. 베트남 미용실이 한 여성의 얼굴에 영구 플라스틱을 넣은 지 넉 달 만에.
 
 루스: 셋째, 이사회 세 자리. 안 되면 5월 정기주총에서 자기네 이사 후보를 지명하겠대요.
 
@@ -451,7 +451,7 @@ NOAH: A café. For the first time in my life, I'm the one buying the coffee.
 
 파이크: 그리고 아시아는요? 면허 미용사는 여러 시장에서 합법이에요. 물량을 테이블에 두고 가는 거예요.
 
-노아: 2주 전, 호찌민의 한 여성이 미용실에서 필러를 맞았어요. 베이라라고 들었죠. 아니었고, 세상 어떤 효소로도 그걸 얼굴에서 빼낼 수 없어요. 그게 테이블 위의 물량이에요, 파이크 씨. 난 그걸 거기 두고 갈 거예요.
+노아: 넉 달 전, 호찌민의 한 여성이 미용실에서 필러를 맞았어요. 베이라라고 들었죠. 아니었고, 세상 어떤 효소로도 그걸 얼굴에서 빼낼 수 없어요. 그게 테이블 위의 물량이에요, 파이크 씨. 난 그걸 거기 두고 갈 거예요.
 
 파이크: 그건 위조품이었어요. 미용사 문제가 아니라.
 

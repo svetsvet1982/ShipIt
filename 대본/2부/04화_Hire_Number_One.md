@@ -205,7 +205,7 @@ MARCUS: What did Denise teach us? Show your work.
 
 NOAH: Fifteen thousand a year more. Over eighteen months, that's about twenty-two thousand dollars. It sounds like a lot, but compared to our total runway, it's a small number.
 
-PRIYA: Two weeks of runway. For the right person.
+PRIYA: About a week of runway. For the right person.
 
 MARCUS: Can we meet in the middle? One forty-two. Plus more options.
 
@@ -507,7 +507,7 @@ LEO: Thanks, Noah. You might have two new things to celebrate soon.
 
 노아: 1년에 1만 5천 더. 18개월이면 약 2만 2천 달러예요. 많아 보이지만, 전체 런웨이에 비하면 작은 숫자예요.
 
-프리야: 런웨이 2주야. 맞는 사람을 위해서라면.
+프리야: 런웨이 일주일 정도야. 맞는 사람을 위해서라면.
 
 마커스: 중간에서 만날 수 있을까? 14만 2천. 대신 옵션을 더 주고.
 

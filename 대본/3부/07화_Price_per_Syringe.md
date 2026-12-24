@@ -153,7 +153,7 @@ ZOE: Exactly. So we need room. Room to discount. Room to fight.
 
 MARCUS: So what is your number, Zoe?
 
-PRIYA: Two numbers? A list price and a launch price?
+PRIYA: Let me guess. Two numbers? A list price and a launch price?
 
 ZOE: List price: four twenty-five. Launch program: three ninety-five. For the first six months.
 
@@ -455,7 +455,7 @@ ZOE: I have twelve ideas already. All on sticky notes. Thursday, nine a.m.
 
 마커스: 그래서 조이의 숫자는 뭐야?
 
-프리야: 숫자 두 개요? 정가랑 출시가?
+프리야: 맞혀 볼게요. 숫자 두 개죠? 정가랑 출시가?
 
 조이: 정가 425달러. 출시 프로그램 395달러. 처음 6개월 동안.
 

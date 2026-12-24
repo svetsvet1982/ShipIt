@@ -27,7 +27,7 @@ ELENA: I use it for staff schedules. Tonight it's for strategy.
 
 NOAH: Two columns. America and Europe. You've already started.
 
-ELENA: I was here early. Mateo had a math test to study for.
+ELENA: I got here early. Mateo needed a quiet house for his math test.
 
 PRIYA: By the way, Noah. Did Lily call your mom?
 
@@ -328,7 +328,7 @@ NOAH: Copy that.
 
 노아: 칸이 두 개네요. 미국과 유럽. 벌써 시작하셨네요.
 
-엘레나: 일찍 왔어요. 마테오가 수학 시험공부를 해야 해서요.
+엘레나: 일찍 왔어요. 마테오가 수학 시험공부를 하느라 집이 조용해야 했거든요.
 
 프리야: 그나저나, 노아. 릴리가 어머니께 전화했어?
 

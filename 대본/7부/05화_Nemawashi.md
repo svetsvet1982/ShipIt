@@ -65,7 +65,7 @@ KENJI: As the marketing authorization holder. Mitsukawa would hold the license w
 
 TANAKA: Dr. Ruiz. A question. Your clinical trials. How many Japanese patients?
 
-ELENA: In the pivotal trial, eleven of two hundred forty were of East Asian descent. None enrolled in Japan.
+ELENA: In the pivotal trial, eleven of three hundred were of East Asian descent. None enrolled in Japan.
 
 TANAKA: Eleven. PMDA will ask for Japanese data. Facial anatomy differs. Vessel depth differs.
 
@@ -201,7 +201,7 @@ ELENA: Thank you. Can I ask why it matters so much to you? Only if you want to s
 
 TANAKA: Perhaps another time. After the study. Over a long dinner.
 
-PAUL: Fujita-san, Paul Novak, CFO. Thank you for the video call. I hear the yen is the problem.
+PAUL: Fujita-san, Paul Brenner, CFO. Thank you for the video call. I hear the yen is the problem.
 
 FUJITA: Yes. We need a yen price. Fixed. For three years.
 
@@ -370,7 +370,7 @@ NOAH: No. But I'm digging around the roots. Before anyone tries to move the tree
 
 다나카: 루이즈 박사님. 질문입니다. 임상시험에서 일본인 환자는 몇 명이었나요?
 
-엘레나: 피벗 임상에서 240명 중 11명이 동아시아계였어요. 일본에서 등록된 사람은 없고요.
+엘레나: 피벗 임상에서 300명 중 11명이 동아시아계였어요. 일본에서 등록된 사람은 없고요.
 
 다나카: 11명. PMDA는 일본인 데이터를 요구할 겁니다. 얼굴 해부학이 다르니까요. 혈관 깊이도 다르고요.
 
@@ -506,7 +506,7 @@ NOAH: No. But I'm digging around the roots. Before anyone tries to move the tree
 
 다나카: 다음에요. 연구가 끝난 뒤에. 긴 저녁 식사 자리에서.
 
-폴: 후지타 상, CFO 폴 노박입니다. 화상 통화 감사합니다. 엔화가 문제라고 들었어요.
+폴: 후지타 상, CFO 폴 브레너입니다. 화상 통화 감사합니다. 엔화가 문제라고 들었어요.
 
 후지타: 네. 엔화 가격이 필요합니다. 고정으로. 3년.
 

@@ -9,7 +9,7 @@
 > - 비즈니스 스킬: 동기 부여 연설, 목표 설정(할당량 산정 근거), 영업 지역 설계, 인센티브 구조 설명, 반발하는 고성과자 관리
 > - 난이도: B2 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내 + 긴 턴 10~15회(30~60단어)(연설 인용 예외 2줄, 40단어 이내).
-> - 복선 설치: **영업 인원 16명(영업 사원 14 + 키 어카운트 매니저 2)** · **Sofia 연설 "Let's not crush this quarter. Let's earn it." / "Our quota is a promise to patients we haven't met yet."** · **지역 설계 = 시장 잠재력 지수(인증 가능 시술자 수·피부과 밀도·Flex 침투율)** · **할당량: 영업 사원당 연 2,200개, 70%가 달성 가능하도록 설정** · 성과급 = 매출 2/3 + 인증 병원·컴플라이언스 1/3 유지 · **Derek: 댈러스 분할에 반발 → 전국 키 어카운트 매니저(Glow 담당)로 전환** · Ava: 오스틴+댈러스 · 신입 Jamal(애틀랜타)·Hannah(시애틀) · 2주 뒤 Glow 미팅(Dr. Nadia Reyes + Greg Holloway)
+> - 복선 설치: **영업 인원 16명(영업 사원 14 + 키 어카운트 매니저 2)** · **Sofia 연설 "Let's not crush this quarter. Let's earn it." / "Our quota is a promise to patients we haven't met yet."** · **지역 설계 = 시장 잠재력 지수(인증 가능 시술자 수·피부과 밀도·Flex 침투율)** · **할당량: 영업 사원당 연 4,000개, 70%가 달성 가능하도록 설정** · 성과급 = 매출 2/3 + 인증 병원·컴플라이언스 1/3 유지 · **Derek: 댈러스 분할에 반발 → 전국 키 어카운트 매니저(Glow 담당)로 전환** · Ava: 오스틴+댈러스 · 신입 Jamal(애틀랜타)·Hannah(시애틀) · 2주 뒤 Glow 미팅(Dr. Nadia Reyes + Greg Holloway)
 
 ---
 
@@ -97,7 +97,7 @@ TYLER: So a territory with lots of Flex gets a lower quota?
 
 GRACE: Slightly lower, because it's harder to win a clinic where Flex is already on the shelf. The goal is a quota that measures your work, not your luck with geography. We don't punish you for Halvern's lunch budget.
 
-SOFIA: Average quota, twenty-two hundred syringes per rep. Per year.
+SOFIA: Average quota, four thousand syringes per rep. Per year.
 
 ROSA: How did you choose that number? Honestly?
 
@@ -115,7 +115,7 @@ DEREK: I've seen all three, at Kessler. Not from bad people, either. From good r
 
 SOFIA: So have I. At Brightline. That's why the quota is honest. And the bonus has guardrails.
 
-AVA: The same one-third rule? Certified clinics and compliance?
+AVA: The same sixty-forty rule? Certified clinics and compliance?
 
 SOFIA: Same rule. Top to bottom. Mine too. Now, the map.
 
@@ -299,7 +299,7 @@ SOFIA: Two weeks. Derek leads. I'll be in the room. And I'll bring the cold pizz
 | Houston | (new hire, Feb — Maria Santos referral) | — | — |
 | **National key accounts (Glow Collective)** | **Derek Shaw** | 300 locations, 40% injector turnover | Contract + 100% certification |
 
-> **Rules:** Average quota 2,200/rep · set for ~70% attainment · Bonus = 2/3 revenue + 1/3 (certified clinics + compliance) — top to bottom · Quarterly award = best customer story (team vote) · Quota hitters → bring one customer to IMCAS Paris (goal, not promise)
+> **Rules:** Average quota 4,000/rep · set for ~70% attainment · Bonus = 60% revenue + 40% (25% certified clinics + 15% compliance) — top to bottom · Quarterly award = best customer story (team vote) · Quota hitters → bring one customer to IMCAS Paris (goal, not promise)
 
 ### ④ 긴 발화 분석
 
@@ -401,7 +401,7 @@ SOFIA: Two weeks. Derek leads. I'll be in the room. And I'll bring the cold pizz
 
 그레이스: 약간 낮아요. 플렉스가 이미 선반에 있는 병원을 따내는 건 더 어려우니까요. 목표는 지역 운이 아니라 여러분의 노력을 측정하는 할당량이에요. 할번 점심 예산 때문에 여러분을 벌주진 않아요.
 
-소피아: 평균 할당량, 영업 사원당 2,200개. 연간.
+소피아: 평균 할당량, 영업 사원당 4,000개. 연간.
 
 로사: 그 숫자를 어떻게 골랐어요? 솔직히요?
 
@@ -419,7 +419,7 @@ SOFIA: Two weeks. Derek leads. I'll be in the room. And I'll bring the cold pizz
 
 소피아: 저도요. 브라이트라인에서. 그래서 할당량이 정직한 거예요. 그리고 보너스엔 안전장치가 있고요.
 
-에이바: 같은 3분의 1 규칙이요? 인증 병원과 컴플라이언스?
+에이바: 같은 60 대 40 규칙이요? 인증 병원과 컴플라이언스?
 
 소피아: 같은 규칙. 위에서 아래까지. 제 것도요. 자, 지도.
 

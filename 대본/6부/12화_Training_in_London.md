@@ -97,11 +97,11 @@ ELENA: Dissolution data. Veyra Fill versus three leading fillers. Same enzyme do
 
 FRASER: What's your n?
 
-ELENA: Two hundred forty in the clinical arm. Lab data in triplicate. The full paper is in your folder. Page six.
+ELENA: Forty in the dissolution study, out of three hundred. The full paper is on page six.
 
 FRASER: Confidence interval?
 
-ELENA: Two point seven to three point five. So the honest claim is somewhere around three, which is why we say 'three times' and never more. If a sales rep ever tells you four or five, they're wrong, and I'd like you to tell me.
+ELENA: Two point three to three point three. So the honest claim is just under three, which is why we say 'almost three times' and never more. If a sales rep ever tells you four or five, they're wrong, and I'd like you to tell me.
 
 FRASER: …That's honest. I'll read page six.
 
@@ -400,11 +400,11 @@ JAMES: From Margaret? That's a standing ovation.
 
 프레이저: 표본 수는요?
 
-엘레나: 임상군 240명. 실험실 데이터는 세 번 반복. 전체 논문은 폴더 6쪽에 있어요.
+엘레나: 전체 300명 중 용해 연구 대상 40명. 전체 논문은 6쪽에 있어요.
 
 프레이저: 신뢰 구간은요?
 
-엘레나: 2.7에서 3.5. 그러니까 정직한 주장은 3 정도예요. 그래서 우린 '3배'라고 하고 절대 그 이상은 안 해요. 영업 담당자가 4배나 5배라고 하면 그건 틀린 거고, 저한테 알려 주셨으면 해요.
+엘레나: 2.3에서 3.3. 그러니까 정직한 주장은 3보다 조금 낮아요. 그래서 우린 '거의 3배'라고 하고 절대 그 이상은 안 해요. 영업 담당자가 4배나 5배라고 하면 그건 틀린 거고, 저한테 알려 주셨으면 해요.
 
 프레이저: …정직하네요. 6쪽 읽어 볼게요.
 

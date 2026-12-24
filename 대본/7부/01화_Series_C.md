@@ -21,7 +21,7 @@ VICTOR: Noah. Welcome to Bluewater. I've read your deck twice. Rebecca has read 
 
 REBECCA: Twenty-three, to be precise. I've prioritized them. Don't worry.
 
-NOAH: Thanks for having us. Paul Novak, our CFO. Dr. Priya Raman, CTO. Dr. Elena Ruiz, Chief Medical Officer.
+NOAH: Thanks for having us. Paul Brenner, our CFO. Dr. Priya Raman, CTO. Dr. Elena Ruiz, Chief Medical Officer.
 
 PAUL: And Richard Hale is joining by video. Our lead board member since the seed round.
 
@@ -327,7 +327,7 @@ PRIYA: Leverage. Not selling.
 
 리베카: 정확히는 스물세 개예요. 우선순위를 매겨 뒀어요. 걱정 마세요.
 
-노아: 초대해 주셔서 감사합니다. CFO 폴 노박. CTO 프리야 라만 박사. 최고 의학 책임자 엘레나 루이즈 박사.
+노아: 초대해 주셔서 감사합니다. CFO 폴 브레너. CTO 프리야 라만 박사. 최고 의학 책임자 엘레나 루이즈 박사.
 
 폴: 그리고 리처드 헤일이 화상으로 참석합니다. 시드 라운드부터 함께한 리드 이사예요.
 

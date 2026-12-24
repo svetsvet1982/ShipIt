@@ -245,7 +245,7 @@ ELENA: Well?
 
 NOAH: Done. Final. He said "not bad at all" about Priya's chemistry.
 
-ELENA: From Tom, that's a standing ovation. And Noah. An email from Tokyo. It's four a.m. there. Ishikawa.
+ELENA: From Tom, that's a standing ovation. And Noah. An email from Tokyo. It's two-thirty a.m. there. Ishikawa.
 
 NOAH: Read it.
 
@@ -554,7 +554,7 @@ NOAH: In the fall. After Seoul. Elena will do it. And I'll be there. The whole t
 
 노아: 끝났어요. 최종. 프리야 화학에 대해 "전혀 나쁘지 않다"고 했어요.
 
-엘레나: 톰한테서면 그건 기립 박수예요. 그리고 노아. 도쿄에서 이메일. 거긴 새벽 4시예요. 이시카와.
+엘레나: 톰한테서면 그건 기립 박수예요. 그리고 노아. 도쿄에서 이메일. 거긴 새벽 2시 반이에요. 이시카와.
 
 노아: 읽어 줘요.
 

@@ -9,7 +9,7 @@
 > - 비즈니스 스킬: 옛 경쟁자와의 대화, 진짜 요청 파악하기, 이해충돌·기밀 경계 설정, 조건부 수락, 자문 역할 정의
 > - 난이도: C1+ · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내 + 긴 턴 10~15회(30~60단어).
-> - 복선 설치: **Castellan 인수 완료 3주 만에 Tom 해고 — 34세 부사장이 화상으로 11분, "Nothing personal. It's just business."(Tom이 7부 6화에서 Noah에게 한 말)** · **Tom 문자 "BBQ? Your city. My treat. For advice. Only advice. —T."** · Diane 경계: Castellan 기밀 정보 듣지 말 것, 문서 받지 말 것 · **Tom, 줄 서서 2시간 대기 — "I've never waited in line for anything."** · **표면 요청: 세 가지 제안(사모펀드 운영 파트너, 중국 경쟁사 미국 대표, Castellan 컨설팅 계약) 중 무엇을? → Noah "What are you really asking?"** · **진짜 요청: Castellan이 메드스파 채널 확대, 텍사스 주의회 필러 시술 자격 법안(면허 의료인만 시술) 반대 로비 → Tom이 법안 찬성 증언, Noah와 나란히 "If I go alone, it's revenge. If we go together, it's safety."** · **Tom의 고백: "Results that stay."는 자신의 문구, 사업자 번호만 있으면 누구에게나 판매(메드스파·주말 과정) + 휴스턴 키친 파티(Destiny, 조리대에 Veyra 상자) 사건을 Veyra 공격 영업에 쓰도록 본인이 승인 — "I sold while knowing."** · **Noah의 조건 3: ①Castellan 기밀 사용 금지(공개 정보·본인 경험만) ②12개월간 Veyra의 돈·고용 없음 ③본인의 잘못을 직접 말할 것** · Elena "If he means it, he's the most powerful witness we'll ever have." · Tom 자문 역할: 텍사스 환자 안전 연합(Elena 의장) 무보수 자문 · **Noah의 조언: 세 제안 모두 아직 받지 말 것 "Take none of them. Not yet."** · Tom "You asked what I really wanted. I never asked you that." · **공청회 2월 18일, Castellan 로비스트 출석 예정 → Noah "This time, the same side."(→13화)**
+> - 복선 설치: **Castellan 인수 완료 3주 만에 Tom 해고 — 34세 부사장이 화상으로 11분, "Nothing personal. It's just business."(Tom이 7부 6화에서 Noah에게 한 말)** · **Tom 문자 "BBQ? Your city. My treat. For advice. Only advice. —T."** · Diane 경계: Castellan 기밀 정보 듣지 말 것, 문서 받지 말 것 · **Tom, 줄 서서 2시간 대기 — "I've never waited in line for anything."** · **표면 요청: 세 가지 제안(사모펀드 운영 파트너, 중국 경쟁사 미국 대표, Castellan 컨설팅 계약) 중 무엇을? → Noah "What are you really asking?"** · **진짜 요청: Castellan이 메드스파 채널 확대, 텍사스 주의회 필러 시술 자격 법안(면허 의료인만 시술) 반대 로비 → Tom이 법안 찬성 증언, Noah와 나란히 "If I go alone, it's revenge. If we go together, it's safety."** · **Tom의 고백: "Results that stay."는 자신의 문구, 사업자 번호만 있으면 누구에게나 판매(메드스파·주말 과정) + 휴스턴 키친 파티(Destiny, 조리대에 Veyra 상자) 사건을 Veyra 공격 영업에 쓰도록 본인이 승인 — "I knew, and I sold anyway."** · **Noah의 조건 3: ①Castellan 기밀 사용 금지(공개 정보·본인 경험만) ②12개월간 Veyra의 돈·고용 없음 ③본인의 잘못을 직접 말할 것** · Elena "If he means it, he's the most powerful witness we'll ever have." · Tom 자문 역할: 텍사스 환자 안전 연합(Elena 의장) 무보수 자문 · **Noah의 조언: 세 제안 모두 아직 받지 말 것 "Take none of them. Not yet."** · Tom "You asked what I really wanted. I never asked you that." · **공청회 2월 18일, Castellan 로비스트 출석 예정 → Noah "This time, the same side."(→13화)**
 
 ---
 
@@ -157,7 +157,7 @@ TOM: Fair. Then let me tell you something that isn't an argument.
 
 NOAH: Go ahead.
 
-TOM: Years ago, Halvern ran a campaign. 'Results that stay.' My line. And we sold to anyone with a tax number, med spas, weekend courses, people we never met. When that girl in Houston was hurt, with your box on the counter, my team used her story to sell against you. I approved it. I sold while knowing.
+TOM: Years ago, Halvern ran a campaign. 'Results that stay.' My line. And we sold to anyone with a tax number, med spas, weekend courses, people we never met. When that girl in Houston was hurt, with your box on the counter, my team used her story to sell against you. I approved it. I knew, and I sold anyway.
 
 NOAH: Destiny Ramos.
 
@@ -280,7 +280,7 @@ NOAH: And on the same side as me. This time, the same side.
 | 5 | What are you really asking? | 진짜로 묻는 게 뭔가? | 장면2. 표면 요청 뒤의 진짜 요청. |
 | 6 | in the public record | 공개 기록에 있는 | 장면2. 기밀이 아님을 분명히 함. |
 | 7 | If I go alone, it's revenge. If we go together, it's safety. | 혼자 가면 복수, 같이 가면 안전. | 장면2. 메시지의 신뢰도 설계. |
-| 8 | I sold while knowing. | 알면서 팔았다. | 장면2. 책임 고백. |
+| 8 | I knew, and I sold anyway. | 알면서 팔았다. | 장면2. 책임 고백. |
 | 9 | advisory role | 자문 역할 | 절정·전환. 고용 없는 협력. |
 | 10 | Take none of them. Not yet. | 아무것도 받지 마라. 아직은. | 마무리. 결정 유예 조언. |
 

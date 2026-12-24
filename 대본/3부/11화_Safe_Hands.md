@@ -255,7 +255,7 @@ NOAH: I don't remember you. I'm sorry.
 
 TASHA: Nobody remembers the nurse. But Lily asked me one question. "Was it my fault?" I didn't have a good answer that night, and I've been thinking about it for four years.
 
-NOAH: At the FDA panel, she said, "I wasn't careless."
+NOAH: At the FDA panel, she said, "My injector was already careless."
 
 TASHA: Good. Someone finally told her. After that night, I started teaching injectors.
 
@@ -559,7 +559,7 @@ NOAH: And Monday, help me hire a sales team. People who ask questions.
 
 타샤: 간호사는 아무도 기억 못 해요. 하지만 릴리가 질문 하나를 했어요. "제 잘못인가요?" 그날 밤 전 좋은 대답을 못 했고, 4년 동안 그걸 생각해 왔어요.
 
-노아: FDA 패널에서 걔가 "저는 부주의하지 않았어요"라고 했어요.
+노아: FDA 패널에서 걔가 "제 시술자는 이미 부주의했어요"라고 했어요.
 
 타샤: 잘됐네요. 마침내 누군가 말해 줬군요. 그날 밤 이후로 전 시술자 교육을 시작했어요.
 

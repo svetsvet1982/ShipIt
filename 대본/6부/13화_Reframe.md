@@ -87,7 +87,7 @@ NOAH: Please.
 
 GRACE: Question one. "What do you know about dissolving filler?" Sixty-four percent said, "All fillers can be dissolved."
 
-ZOE: That's not wrong. But ours dissolves three times faster.
+ZOE: That's not wrong. But ours dissolves almost three times faster.
 
 GRACE: Patients don't hear 'faster.' They hear 'dissolve.' And once they believe every filler dissolves, they think, 'So all of them are the same,' which means they choose on price. Our biggest advantage disappears in a single word.
 
@@ -155,7 +155,7 @@ ZOE: But I'm not killing "The filler you can take back." It's still true.
 
 NOAH: Don't kill it. Move it. It becomes the reason to believe. Not the headline.
 
-ZOE: Headline: "Only medical hands." Proof: "And if anything happens, it dissolves three times faster." I like that.
+ZOE: Headline: "Only medical hands." Proof: "And if anything happens, it dissolves almost three times faster." I like that.
 
 SOFIA: Let me reframe it for nurses. Not "buy our filler." "Show your patients you're the real thing."
 
@@ -394,7 +394,7 @@ ELENA: It's been one weekend since Paris. Every weekend.
 
 그레이스: 질문 1. "필러 용해에 대해 무엇을 아나요?" 64%가 "모든 필러는 녹일 수 있다"고 답했어요.
 
-조이: 틀린 말은 아니죠. 하지만 우리 건 세 배 빨리 녹아요.
+조이: 틀린 말은 아니죠. 하지만 우리 건 거의 세 배 빨리 녹아요.
 
 그레이스: 환자들은 '더 빨리'를 안 들어요. '녹는다'를 듣죠. 그리고 모든 필러가 녹는다고 믿으면 '그럼 다 똑같네'라고 생각해요. 그 말은 가격으로 고른다는 거예요. 우리의 가장 큰 강점이 단어 하나에 사라지는 거죠.
 
@@ -462,7 +462,7 @@ ELENA: It's been one weekend since Paris. Every weekend.
 
 노아: 죽이지 마요. 옮겨요. 믿을 이유가 되는 거예요. 헤드라인 말고.
 
-조이: 헤드라인: "의료인의 손만." 근거: "그리고 무슨 일이 생기면, 세 배 빨리 녹는다." 좋네요.
+조이: 헤드라인: "의료인의 손만." 근거: "그리고 무슨 일이 생기면, 거의 세 배 빨리 녹는다." 좋네요.
 
 소피아: 간호사용으로 다시 짜 볼게요. "우리 필러 사세요" 말고. "환자에게 당신이 진짜라는 걸 보여 주세요."
 

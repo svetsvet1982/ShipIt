@@ -21,7 +21,7 @@ OPERATOR: Good afternoon. Welcome to the Veyra Aesthetics first-quarter earnings
 
 PAUL: Here we go. Breathe, everyone.
 
-RUTH: "Today's remarks include forward-looking statements, which involve risks and uncertainties. Actual results may differ materially. With me today are Noah Bennett, our CEO, Paul Novak, our CFO, and Dr. Marisol Vega, our CTO. Noah?"
+RUTH: "Today's remarks include forward-looking statements, which involve risks and uncertainties. Actual results may differ materially. With me today are Noah Bennett, our CEO, Paul Brenner, our CFO, and Dr. Marisol Vega, our CTO. Noah?"
 
 ELENA: She read it like a pharmaceutical ad. Perfectly calm.
 
@@ -325,7 +325,7 @@ GRACE: Already sent. Noah, the serial scans caught it. The system works. Now we 
 
 폴: 시작이다. 다들 숨 쉬어요.
 
-루스: "오늘 발언에는 위험과 불확실성을 수반하는 미래 예측 진술이 포함됩니다. 실제 결과는 크게 다를 수 있습니다. 오늘 함께하는 분은 CEO 노아 베넷, CFO 폴 노박, CTO 마리솔 베가 박사입니다. 노아?"
+루스: "오늘 발언에는 위험과 불확실성을 수반하는 미래 예측 진술이 포함됩니다. 실제 결과는 크게 다를 수 있습니다. 오늘 함께하는 분은 CEO 노아 베넷, CFO 폴 브레너, CTO 마리솔 베가 박사입니다. 노아?"
 
 엘레나: 제약 광고처럼 읽었네요. 완벽하게 침착하게.
 

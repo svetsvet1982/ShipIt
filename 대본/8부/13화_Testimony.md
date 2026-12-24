@@ -9,7 +9,7 @@
 > - 비즈니스 스킬: 공청회 증언, 이해관계 공개, 적대적 질문 대응, 수정안 제안, 공동 성명, "I yield my time."
 > - 난이도: C1+ · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내 + 긴 턴 10~15회(30~60단어).
-> - 복선 설치: **HB 1147: 필러 시술은 면허 의료인(의사·PA·간호사 — 의사 위임)만, 주말 자격증 불인정, 모든 주사기 시술자까지 추적** · **James 문자: 영국 법안 국왕 재가(Royal Assent) — "It's Friday somewhere."** · 증언 3분 제한, 서면 증언 제출 · **반대: Brett Lawson(Castellan) "access and affordability" / Crystal Dunn(메드스파 업주, 직원 14명) "This bill will close four hundred small businesses."** · Rep. Hollis: 규제 회의론, "Isn't this just a big company pulling up the ladder?" · **Noah 이해관계 공개(James 방식) "It helps us. That's why I declared it. Judge the data, not me." / Tom: 무보수 증인, "I sold while knowing." — 공개 기록에** · **Carla Ramos: "Your name was on that box. Today I'm standing next to the man whose name was on it." Destiny는 간호학과 재학 중** · **Noah 수정안: 12개월 전환 기간 + 현장 감독 의사 하 간호사 위임 시술 허용 → Crystal의 직원 재교육 경로 / Hollis 지지 → 7대 2 위원회 통과(초당적)** · Lawson: 추적 의무 질문에 "We'd need to study that." → Garza "On the record." · **의사당 계단: Elena가 Tom에게 악수를 청함(10년 전 거절의 회수)** · Tom "I yield my time." · **Claire 전화: 결혼식 석 달 뒤, Marcus가 들러리 연설 리허설 원함 → Noah "Elena, while I'm gone, you'll have full authority."(→14화)**
+> - 복선 설치: **HB 1147: 필러 시술은 면허 의료인(의사·PA·간호사 — 의사 위임)만, 주말 자격증 불인정, 모든 주사기 시술자까지 추적** · **James 문자: 영국 법안 국왕 재가(Royal Assent) — "It's Friday somewhere."** · 증언 3분 제한, 서면 증언 제출 · **반대: Brett Lawson(Castellan) "access and affordability" / Crystal Dunn(메드스파 업주, 직원 14명) "This bill will close four hundred small businesses."** · Rep. Hollis: 규제 회의론, "Isn't this just a big company pulling up the ladder?" · **Noah 이해관계 공개(James 방식) "It helps us. That's why I declared it. Judge the data, not me." / Tom: 무보수 증인, "I knew, and I sold anyway." — 공개 기록에** · **Carla Ramos: "Your name was on that box. Today I'm standing next to the man whose name was on it." Destiny는 간호학과 재학 중** · **Noah 수정안: 12개월 전환 기간 + 현장 감독 의사 하 간호사 위임 시술 허용 → Crystal의 직원 재교육 경로 / Hollis 지지 → 7대 2 위원회 통과(초당적)** · Lawson: 추적 의무 질문에 "We'd need to study that." → Garza "On the record." · **의사당 계단: Elena가 Tom에게 악수를 청함(10년 전 거절의 회수)** · Tom "I yield my time." · **Claire 전화: 결혼식 석 달 뒤, Marcus가 들러리 연설 리허설 원함 → Noah "Elena, while I'm gone, you'll have full authority."(→14화)**
 
 ---
 
@@ -89,7 +89,7 @@ TOM: Madam Chair, members. I'm here as an individual. No one is paying me. For t
 
 HOLLIS: Go ahead, Mr. Brennan.
 
-TOM: I wrote the line "Results that stay." I sold to anyone with a tax number. Med spas I never visited, weekend courses I never checked. When a young woman in Houston was hurt at a kitchen party, my team used her story to sell against a competitor. I approved it. I sold while knowing. This bill would have stopped me.
+TOM: I wrote the line "Results that stay." I sold to anyone with a tax number. Med spas I never visited, weekend courses I never checked. When a woman in Houston was hurt at a kitchen party, my team used her story against a competitor. I approved it. I knew, and I sold anyway. This bill would have stopped me.
 
 GARZA: …Thank you, Mr. Brennan. That's on the record.
 
