@@ -29,7 +29,7 @@ NOAH: Anke Fischer, everyone. Germany country manager. You met her at IMCAS. She
 
 PRIYA: In German. About crosslinker chemistry. I answered with one German word. We've been friends since.
 
-ELENA: Before we start, Noah has three rules. This room has never met in one room before.
+ELENA: Before we start, Noah has three rules. This group has never met in one room before.
 
 NOAH: One. You all got the materials forty-eight hours ago. Nobody should be reading for the first time in this room. Many of you work in your second language, and reading takes longer that way, so the pre-read is how we make sure everyone starts equal.
 
@@ -101,7 +101,7 @@ HAEUN: A floor is good. But clinics will ask, "Why can nurses inject in London, 
 
 JAMES: Excellent question. Better than mine.
 
-ELENA: The answer is: "We follow the strictest of two rules. Ours, or your country's."
+ELENA: The answer is: "We follow the stricter of the two rules. Ours, or your country's."
 
 HAEUN: That I can say. In Korean. And in English.
 
@@ -117,7 +117,7 @@ ANKE: Thirteen.
 
 NOAH: Thirteen. Thank you, Anke.
 
-SOFIA: That took thirty-five minutes. In Texas, it would've taken five. And we'd have got it wrong.
+SOFIA: That took thirty-five minutes. In Texas, it would've taken five. And we'd have gotten it wrong.
 
 ### 장면2 — 오후 1시, 문화 희석
 
@@ -189,7 +189,7 @@ SOFIA: Thirty percent of every sales bonus tied to compliance. Certified injecto
 
 ANKE: Only thirty?
 
-SOFIA: Thirty is enough to change behaviour without breaking the team. If we go to fifty, my best reps leave for Halvern, and Hannah Lloyd would hire them within a week. Then we'd have perfect compliance and nobody left to sell anything.
+SOFIA: Thirty is enough to change behavior without breaking the team. If we go to fifty, my best reps leave for Halvern, and Hannah Lloyd would hire them within a week. Then we'd have perfect compliance and nobody left to sell anything.
 
 JAMES: She would. She's very good. Annoyingly.
 

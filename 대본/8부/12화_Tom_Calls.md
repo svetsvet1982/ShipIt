@@ -157,7 +157,7 @@ TOM: Fair. Then let me tell you something that isn't an argument.
 
 NOAH: Go ahead.
 
-TOM: Years ago, Halvern ran a campaign. 'Results that stay.' My line. And we sold to anyone with a tax number, medspas, weekend courses, people we never met. When that girl in Houston was hurt, with your box on the counter, my team used her story to sell against you. I approved it. I sold while knowing.
+TOM: Years ago, Halvern ran a campaign. 'Results that stay.' My line. And we sold to anyone with a tax number, med spas, weekend courses, people we never met. When that girl in Houston was hurt, with your box on the counter, my team used her story to sell against you. I approved it. I sold while knowing.
 
 NOAH: Destiny Ramos.
 

@@ -127,7 +127,7 @@ ZOE: Guilty. And now I work for a filler company.
 
 MONICA: That's what confuses me. A needle company. Selling skincare. In my stores. Why?
 
-AVA: Can I answer? I worked at a medspa front desk for four years.
+AVA: Can I answer? I worked at a med spa front desk for four years.
 
 MONICA: Please.
 
@@ -143,7 +143,7 @@ MONICA: Do you have sell-through data? Real data. Not a deck.
 
 ZOE: Glow Collective launched it sixty days ago across three hundred locations, and sell-through is seventy-one percent. That's not a forecast or a focus group. Those are real bottles bought by real patients, and I can send you the weekly reports tonight.
 
-MONICA: Seventy-one percent in sixty days? In medspas?
+MONICA: Seventy-one percent in sixty days? In med spas?
 
 AVA: And forty percent of buyers reordered within a month. Through our app.
 
@@ -161,7 +161,7 @@ ZOE: Our medical lead would fire me for a miracle. She's very strict.
 
 MONICA: Good. My returns are lower when the box tells the truth.
 
-AVA: That's true at medspas too. Fewer complaints.
+AVA: That's true at med spas too. Fewer complaints.
 
 MONICA: Price?
 

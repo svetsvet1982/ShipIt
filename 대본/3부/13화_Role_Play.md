@@ -183,7 +183,7 @@ TASHA: Time. Claims, perfect. Listening, excellent. Objections, good after a wob
 
 ### 절정·전환 — 오후 5시, 복도
 
-DEREK: Fifteen years. Three President's Clubs. And a medspa receptionist beats me.
+DEREK: Fifteen years. Three President's Clubs. And a med spa receptionist beats me.
 
 NOAH: She didn't beat you. She played a different game.
 

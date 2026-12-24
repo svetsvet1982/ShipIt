@@ -63,9 +63,9 @@ ELENA: Vascular event. Lumi Gangnam. Nose. Two minutes in. Sit there. Don't spea
 
 NOAH: …
 
-ELENA: Dr. Song, describe the skin. Colour. Pattern. Is it spreading?
+ELENA: Dr. Song, describe the skin. Color. Pattern. Is it spreading?
 
-SONG: Pale centre. A faint purple net at the edges. Toward the tip. It's not spreading. I think.
+SONG: Pale center. A faint purple net at the edges. Toward the tip. It's not spreading. I think.
 
 ELENA: "I think" is fine. Tell me again in sixty seconds. What's her vision?
 
@@ -103,7 +103,7 @@ SONG: Second dose. Ten twenty-two. Massaging.
 
 TASHA: Ji-woo, you're doing great. Keep the compress warm. Change it every two minutes.
 
-JIWOO: I did your card. The First Ten Seconds. Last year. I remember it. Every line.
+JIWOO: I downloaded your card. The First Ten Seconds. Last year. I remember it. Every line.
 
 TASHA: Then you already know what comes next.
 
@@ -185,7 +185,7 @@ MINHO: The same doctor? Still?
 
 SONG: Dr. Ruiz. Refill again. Pressing. Releasing. One… two. Two seconds.
 
-ELENA: Two seconds. Colour?
+ELENA: Two seconds. Color?
 
 SONG: Pink. The net is gone. The tip is pink. Ten twenty-seven.
 
@@ -199,7 +199,7 @@ TASHA: Ji-woo, I wrote that card in year three, for a night exactly like this. I
 
 JIWOO: Then thank you. And thank Margaret. Grace told me her story. "Treat first, dear."
 
-CHOI: Dr. Ruiz, here's the post-event plan. Compress off, and aspirin per protocol. We'll bring her back for a follow-up in forty-eight hours, and she'll send photos every day until then, so we can catch any late change in colour early.
+CHOI: Dr. Ruiz, here's the post-event plan. Compress off, and aspirin per protocol. We'll bring her back for a follow-up in forty-eight hours, and she'll send photos every day until then, so we can catch any late change in color early.
 
 ELENA: Agreed. And a report to the Korean ministry. Voluntary. Tomorrow. With the timeline. Minute by minute.
 
@@ -243,7 +243,7 @@ SONG: My hands are shaking now. Not during. Now. Is that normal?
 
 ELENA: Completely. During, you were a doctor. Now, you're a person. Go home. Eat something. Sleep.
 
-TASHA: And write down what you felt, tonight, while it's fresh. Not the clinical notes. The fear, the decisions, the moment you saw the colour come back. You'll teach it someday, and your story will help a young doctor more than any card I could write.
+TASHA: And write down what you felt, tonight, while it's fresh. Not the clinical notes. The fear, the decisions, the moment you saw the color come back. You'll teach it someday, and your story will help a young doctor more than any card I could write.
 
 JIWOO: Dr. Ruiz. One more thing. Keep her warm? Tonight? Is that right?
 

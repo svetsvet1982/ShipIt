@@ -39,7 +39,7 @@ ELENA: It passed. Two years of hearings, and it passed.
 
 NOAH: Tell him we'll try to make it two in one week.
 
-DIANE: Who's against us: Brett Lawson, Castellan's government relations man. And a Round Rock medspa owner. Don't attack her.
+DIANE: Who's against us: Brett Lawson, Castellan's government relations man. And a Round Rock med spa owner. Don't attack her.
 
 ELENA: I'd never attack her. She's not the problem. The ladder she's standing on is.
 
@@ -57,7 +57,7 @@ LAWSON: Thank you, Madam Chair. Castellan shares the committee's commitment to p
 
 GARZA: Thank you. Ms. Dunn?
 
-CRYSTAL: Good morning. I'm Crystal Dunn. I own a medspa in Round Rock. Fourteen employees, mostly women, mostly single moms. My injectors took a certified weekend course. They're careful. This bill will close four hundred small businesses like mine, and it'll put my people out of work.
+CRYSTAL: Good morning. I'm Crystal Dunn. I own a med spa in Round Rock. Fourteen employees, mostly women, mostly single moms. My injectors took a certified weekend course. They're careful. This bill will close four hundred small businesses like mine, and it'll put my people out of work.
 
 HOLLIS: Ms. Dunn, thank you. That's exactly my concern. Isn't this just big companies pulling up the ladder behind them?
 
@@ -89,7 +89,7 @@ TOM: Madam Chair, members. I'm here as an individual. No one is paying me. For t
 
 HOLLIS: Go ahead, Mr. Brennan.
 
-TOM: I wrote the line "Results that stay." I sold to anyone with a tax number. Medspas I never visited, weekend courses I never checked. When a young woman in Houston was hurt at a kitchen party, my team used her story to sell against a competitor. I approved it. I sold while knowing. This bill would have stopped me.
+TOM: I wrote the line "Results that stay." I sold to anyone with a tax number. Med spas I never visited, weekend courses I never checked. When a young woman in Houston was hurt at a kitchen party, my team used her story to sell against a competitor. I approved it. I sold while knowing. This bill would have stopped me.
 
 GARZA: …Thank you, Mr. Brennan. That's on the record.
 
@@ -145,7 +145,7 @@ NOAH: May I propose something, Representative? Not as a CEO. As someone who want
 
 HOLLIS: Go on.
 
-NOAH: Two amendments. First, a twelve-month transition period, so existing medspas can adjust. Second, allow registered nurses to inject under the delegation of a supervising physician who is on site. Ms. Dunn's injectors could train as nurses, or work under a doctor, instead of losing their jobs. Veyra would fund training scholarships for the first two hundred.
+NOAH: Two amendments. First, a twelve-month transition period, so existing med spas can adjust. Second, allow registered nurses to inject under the delegation of a supervising physician who is on site. Ms. Dunn's injectors could train as nurses, or work under a doctor, instead of losing their jobs. Veyra would fund training scholarships for the first two hundred.
 
 HOLLIS: Scholarships. From the company that benefits.
 
@@ -159,7 +159,7 @@ ELENA: That's what the scholarship is for. And while they train, they can work u
 
 CRYSTAL: …Then I'd want to see that in writing. But I'd want to see it.
 
-HOLLIS: Mr. Lawson. Castellan sells to medspas. Would Castellan support tracing every syringe to the injector?
+HOLLIS: Mr. Lawson. Castellan sells to med spas. Would Castellan support tracing every syringe to the injector?
 
 LAWSON: We'd need to study that, Representative.
 

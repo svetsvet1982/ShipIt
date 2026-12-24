@@ -143,7 +143,7 @@ ELENA: He's not reading. He's speaking. Good.
 
 NOAH: We built a filler you can take back, and for a long time I thought that was the whole answer. But in Seoul, I learned the product isn't enough. Without trained injectors, honest distribution, and a system that responds at midnight, even the safest filler can hurt someone.
 
-HAEUN: Here comes the line. He practised it on the plane. Twelve hours.
+HAEUN: Here comes the line. He practiced it on the plane. Twelve hours.
 
 NOAH: "This marks the beginning of a long-term partnership. Not between three companies. Between everyone who holds a syringe in Asia."
 
@@ -155,7 +155,7 @@ MC: Remarks from Mr. Park Jeong-ho, Chief Executive Officer, Seorin Bio.
 
 PARK: I'll be brief. Army cooks are brief. Five years ago, different sides. This time, the same side.
 
-SUJIN: He practised that for three days. In the car. Out loud.
+SUJIN: He practiced that for three days. In the car. Out loud.
 
 MARCUS: Thirty-one seconds. That's a record for a speech in this building. I'd bet on it.
 

@@ -33,7 +33,7 @@ GRACE: Daeyang Bio is in the next aisle. Two hundred square meters. With a robot
 
 ZOE: We don't need a robot. We have a stage. Thirty seats. Four demos a day.
 
-GRACE: And we have Ha-eun. Our first Korean hire. She's been practising her pitch since February.
+GRACE: And we have Ha-eun. Our first Korean hire. She's been practicing her pitch since February.
 
 HAEUN: Good morning, Mr. Bennett. I'm very nervous. My English is… okay. My pitch is better.
 
@@ -41,7 +41,7 @@ NOAH: Call me Noah. And your English is better than my Korean. I can say "thank 
 
 HAEUN: "Gamsahamnida." It's a good start.
 
-ZOE: Booth rules, same as Paris. Smile at everyone, even when your feet hurt. Scan every badge, because a conversation without a scan is just a nice chat. Never criticise a competitor, and never promise a price, not even a small discount, because pricing gets decided later, not on the show floor.
+ZOE: Booth rules, same as Paris. Smile at everyone, even when your feet hurt. Scan every badge, because a conversation without a scan is just a nice chat. Never criticize a competitor, and never promise a price, not even a small discount, because pricing gets decided later, not on the show floor.
 
 ELENA: And one new rule. In Korea, offer your card with both hands. And receive theirs the same way.
 
@@ -73,7 +73,7 @@ ELENA: He's very good. Calm hands. Clear voice.
 
 CHOI: Now, the part you came for. Two gels. Veyra left, a leading filler right. Same enzyme, same dose.
 
-PRIYA: This is my favourite part. Every time.
+PRIYA: This is my favorite part. Every time.
 
 CHOI: Watch the timer. In an occlusion, every minute counts. Every single one.
 
@@ -103,7 +103,7 @@ NOAH: Zoe, can we put that on a poster?
 
 ZOE: Not without Dr. Choi's consent, in writing, and a Korean legal review. I learned my lesson in London. A great quote is worth nothing if it gets the whole campaign pulled, so this time we check first and print second, even if it means waiting a few weeks.
 
-GRACE: Korean medical advertising rules are strict. Even stricter than Germany for some claims.
+GRACE: Korean medical advertising rules are strict. Even stricter than Germany's for some claims.
 
 HAEUN: Excuse me, Noah. A nurse is asking for you. She says she's "number five hundred thousand."
 
@@ -245,7 +245,7 @@ GRACE: And Ms. Han said "history" with Mr. Park. In Korean business, that word i
 
 NOAH: Halvern left Seorin for Daeyang five years ago, with a one-line email. I don't think Mr. Park has ever forgotten it. Daeyang is the company that took that business from him, which means asking him to sit at the same table as Ms. Han is asking a lot.
 
-GRACE: Then Mr. Park and Ms. Han were on opposite sides. Now she wants him inside. That's not small.
+GRACE: Back then, Mr. Park and Ms. Han were on opposite sides. Now she wants him inside. That's not small.
 
 ZOE: Day two numbers. Nine hundred twelve badges. Three hundred qualified doctors. And one joint venture proposal.
 

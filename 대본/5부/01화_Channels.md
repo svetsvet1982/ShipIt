@@ -127,7 +127,7 @@ DEREK: Direct. Our reps sell to derms and plastic surgeons. Pros: control, trust
 
 GRACE: Cost per new clinic is about four thousand dollars. Each rep adds about six clinics a month.
 
-ZOE: Chains. Big medspa groups. One contract, hundreds of locations.
+ZOE: Chains. Big med spa groups. One contract, hundreds of locations.
 
 DEREK: Glow Collective is the biggest. Three hundred locations. Their buyer is Greg Holloway. Tough man.
 

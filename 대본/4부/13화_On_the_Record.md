@@ -91,7 +91,7 @@ NOAH: Our root cause report describes the change. It's public. On our website.
 
 ALEX: So it's Meridian's fault?
 
-NOAH: We're responsible for our product, not our supplier. Our name is on the box, and doctors chose us, not Meridian. So when something goes wrong, the responsibility stops with us.
+NOAH: Our product is our responsibility, not our supplier's. Our name is on the box, and doctors chose us, not Meridian. So when something goes wrong, the responsibility stops with us.
 
 ALEX: That's an unusual answer. Most CEOs would blame the supplier.
 
@@ -251,7 +251,7 @@ ZOE: Your phone. It's… Tom Brennan.
 
 TOM: Noah. The memo story. Did you talk to Rivera about it?
 
-NOAH: No. Read our article. And read theirs. My name isn't there.
+NOAH: No. Read our article. And read the memo story. My name isn't there.
 
 TOM: I read both. Twice. You called me "a very good competitor."
 
@@ -303,16 +303,16 @@ NOAH: Why the hardest one first?
 
 ### ④ 긴 발화 분석
 
-> **NOAH (장면1):** "We're responsible for our product, not our supplier. Our name is on the box, and doctors chose us, not Meridian. So when something goes wrong, the responsibility stops with us."
+> **NOAH (장면1):** "Our product is our responsibility, not our supplier's. Our name is on the box, and doctors chose us, not Meridian. So when something goes wrong, the responsibility stops with us."
 
 | 구조 | 영어 | 기능 |
 |---|---|---|
-| ① 입장(대비) | We're responsible for our product, not our supplier. | 탓하라는 유도 질문에 "A가 아니라 B"로 책임 선언 |
+| ① 입장(대비) | Our product is our responsibility, not our supplier's. | 탓하라는 유도 질문에 "A가 아니라 B"로 책임 선언 |
 | ② 근거(사실 2개) | Our name is on the box, and doctors chose us, not Meridian. | 누구도 반박할 수 없는 사실로 입장을 받침 |
 | ③ 결론(원칙) | So when something goes wrong, the responsibility stops with us. | so로 원칙을 일반화해 인용되기 좋은 한 문장으로 마무리 |
 
 **활용 패턴:** "We're responsible for X, not Y." → 사실 근거 → So + 원칙
-**연결 표현:** not our supplier(공급사가 아니라) · when something goes wrong(뭔가 잘못되면) · the responsibility stops with us(책임은 우리에게서 끝난다)
+**연결 표현:** not our supplier's(공급사가 아니라) · when something goes wrong(뭔가 잘못되면) · the responsibility stops with us(책임은 우리에게서 끝난다)
 **연습:** 협력사 실수로 생긴 문제를 묻는 고객에게, 남 탓 없이 같은 구조로 30단어 안팎으로 답해 보기.
 
 ---
@@ -555,7 +555,7 @@ NOAH: Why the hardest one first?
 
 톰: 노아. 메모 기사. 리베라한테 그 얘기 했어?
 
-노아: 아니요. 우리 기사 읽어 봐요. 그리고 그쪽 기사도. 제 이름은 없어요.
+노아: 아니요. 우리 기사 읽어 봐요. 그리고 메모 기사도. 제 이름은 없어요.
 
 톰: 둘 다 읽었어. 두 번. 날 "아주 좋은 경쟁자"라고 했더군.
 

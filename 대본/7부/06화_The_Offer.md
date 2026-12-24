@@ -105,7 +105,7 @@ NOAH: Halvern's scale. In one hundred countries.
 
 TOM: In one hundred twelve countries. Your filler in every one of them. Isn't that what you wanted? Safety everywhere?
 
-NOAH: That's a good line. Did you practise it?
+NOAH: That's a good line. Did you practice it?
 
 TOM: Twice. In the car. It sounded better in the car.
 

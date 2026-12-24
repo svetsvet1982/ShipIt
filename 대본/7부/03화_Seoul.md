@@ -19,7 +19,7 @@
 
 GRACE: Quick review before we go in. My mother's rules. Rule one?
 
-MARCUS: Business cards with both hands. Read it. Don't pocket it. I've been practising since year three.
+MARCUS: Business cards with both hands. Read it. Don't pocket it. I've been practicing since year three.
 
 GRACE: Rule three?
 
@@ -37,11 +37,11 @@ MARCUS: Mr. Park. Good to see you, sir. Your cafeteria's kimchi stew. I've thoug
 
 PARK: I was an army cook. That stew is my recipe. Today, you'll have it again.
 
-SUJIN: Please, come in. Mr. Park sits at the centre. Mr. Bennett, opposite him. Please.
+SUJIN: Please, come in. Mr. Park sits at the center. Mr. Bennett, opposite him. Please.
 
 KANG: Kang Tae-ho. Plant director. Welcome. This is Jung Min-seok. Our new process engineer.
 
-JUNG: Nice to meet you. It's an honour.
+JUNG: Nice to meet you. It's an honor.
 
 NOAH: Thank you for having us. Mr. Park, in Seoul you said, "Listen carefully. Promise nothing." I did both.
 
@@ -99,7 +99,7 @@ KANG: I agree. He's new. But he's careful. That's why I hired him.
 
 GRACE: Nicely done, Priya. You asked him directly, so he got credit for his own work, and then you confirmed it with his boss, so Director Kang stayed in charge. Both of them kept face, and you still got the real number. In Korea, that's harder than it looks.
 
-PRIYA: I learned in Munich. Katrin criticised my section in front of everyone. I didn't enjoy it.
+PRIYA: I learned in Munich. Katrin criticized my section in front of everyone. I didn't enjoy it.
 
 MARCUS: How much for Line C?
 
@@ -157,7 +157,7 @@ PARK: You would. She would not have liked Halvern.
 
 GRACE: He stopped smiling. And he's pouring slowly.
 
-PARK: Five years ago, Halvern spent six months here. Audits, visits, promises about a long future together. My people worked very hard to pass every inspection. Then one email arrived. One line. And they were gone to Daeyang. No call, no meeting, not even a reason we could learn from.
+PARK: Five years ago, Halvern spent six months here. Audits, visits, promises about a long future together. My people worked very hard to pass every inspection. Then one email arrived. One line. And they had moved to Daeyang. No call, no meeting, not even a reason we could learn from.
 
 NOAH: You told Marcus. In year three. "We have the same scar."
 
@@ -171,7 +171,7 @@ SUJIN: I was one of the people who stayed. We all took a pay cut for a year, and
 
 NOAH: I'm sorry. I didn't know it was that serious.
 
-PARK: Two years ago, Ms. Han came here. Alone. No lawyers. She bowed. She apologised. Personally.
+PARK: Two years ago, Ms. Han came here. Alone. No lawyers. She bowed. She apologized. Personally.
 
 GRACE: In Korea, a personal apology from an executive is not small. It's very rare.
 

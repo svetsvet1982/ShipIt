@@ -95,9 +95,9 @@ CLAIRE: And last Thursday. I-35. What happened?
 
 NOAH: …Who told you?
 
-CLAIRE: Nobody. Your car told me. The rumble strip marks on the right tyre. I'm an engineer.
+CLAIRE: Nobody. Your car told me. The rumble strip marks on the right tire. I'm an engineer.
 
-NOAH: I drifted. For a second. I'd been on calls all day, I was tired, and the road was straight and quiet. Then the noise under the tyres woke me up, I pulled back into my lane, and that was it. It was fine.
+NOAH: I drifted. For a second. I'd been on calls all day, I was tired, and the road was straight and quiet. Then the noise under the tires woke me up, I pulled back into my lane, and that was it. It was fine.
 
 CLAIRE: It was fine. Like "it's okay." Like the bridge text I sent you in February.
 

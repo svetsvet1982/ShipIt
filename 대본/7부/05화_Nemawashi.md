@@ -29,7 +29,7 @@ KENJI: One. Business cards. Offer with both hands, a small bow. Place theirs on 
 
 ZOE: Seating order. Like a map. So you remember who's who.
 
-KENJI: Exactly. Two. Bennett-san sits farthest from the door. That's the seat of honour. Kamiza.
+KENJI: Exactly. Two. Bennett-san sits farthest from the door. That's the seat of honor. Kamiza.
 
 NOAH: And three?
 
@@ -61,7 +61,7 @@ KENJI: Bennett-san, please. The floor is yours.
 
 NOAH: Thank you. In short, we'd like Mitsukawa as our partner in Japan, for exclusive distribution and for regulatory approval. You know this market and its regulators far better than we do, and we bring a product with a safety system built around it. We'd rather enter Japan slowly with the right partner than quickly with the wrong one.
 
-KENJI: As the marketing authorisation holder. Mitsukawa would hold the licence with PMDA. Our regulator.
+KENJI: As the marketing authorization holder. Mitsukawa would hold the license with PMDA. Our regulator.
 
 TANAKA: Dr. Ruiz. A question. Your clinical trials. How many Japanese patients?
 
@@ -75,7 +75,7 @@ TANAKA: May I explain why this matters to me? Personally?
 
 NOAH: Please.
 
-TANAKA: In Japan, few HA fillers are approved. So many doctors personally import unapproved fillers, which is legal, but there is no tracking at all. This worries me more than any single product, and it is the problem I have been trying to solve for many years.
+TANAKA: In Japan, few HA fillers are approved. So, many doctors personally import unapproved fillers, which is legal, but there is no tracking at all. This worries me more than any single product, and it is the problem I have been trying to solve for many years.
 
 ELENA: No tracking. So when something goes wrong, nobody knows which product it was.
 
@@ -171,7 +171,7 @@ KENJI: Much more. May I tell you something? Off the record?
 
 NOAH: Please.
 
-KENJI: Her father was a dermatologist. He treated a patient from an unapproved filler. The patient lost sight in one eye.
+KENJI: Her father was a dermatologist. He treated a complication from an unapproved filler. The patient lost sight in one eye.
 
 ELENA: …And nobody knew which product it was.
 
@@ -217,7 +217,7 @@ NOAH: Ishikawa-san. Thank you for the invitation. Your English is… better than
 
 ISHIKAWA: Yesterday, a managing director. This morning, a Stanford graduate. In the meeting room, I listen. At breakfast, I can ask what I really want to know. So, one question. If Halvern buys you, what happens to us?
 
-NOAH: …You've heard the rumour. In Tokyo.
+NOAH: …You've heard the rumor. In Tokyo.
 
 ISHIKAWA: Halvern's Japan office is two floors below ours. Their people drink in Shimbashi too.
 
@@ -274,7 +274,7 @@ NOAH: No. But I'm digging around the roots. Before anyone tries to move the tree
 | # | 표현 | 뜻 | 대본 속 쓰임 / 비즈니스 활용 |
 |---|---|---|---|
 | 1 | The floor is yours. | 발언하시라. | 장면1. 공식 회의 진행. |
-| 2 | marketing authorisation holder | 제조판매업자(허가 보유자) | 장면1. 해외 규제 승인 구조. |
+| 2 | marketing authorization holder | 제조판매업자(허가 보유자) | 장면1. 해외 규제 승인 구조. |
 | 3 | We will consider it positively. | 긍정적으로 검토하겠다(결정 아님). | 장면1. 일본식 유보 표현. |
 | 4 | Decisions are announced, not made. | 결정은 (회의에서) 발표될 뿐, 내려지지 않는다. | 장면2. 일본 회의의 성격. |
 | 5 | nemawashi / ringi-sho | 사전 합의 / 품의서 | 장면2. 일본 의사결정 절차. |
@@ -299,7 +299,7 @@ NOAH: No. But I'm digging around the roots. Before anyone tries to move the tree
 | 6 | Compliance · President's office | Size of deal | Kenji | ⏳ |
 | 7 | **Ishikawa Hiroshi (MD, final)** | **"If Halvern buys you, what happens to us?"** | Stay independent — "Let me show you. Not tell you." | ⏳ Ringi conclusion **June 30** |
 
-> **Proposed structure:** Mitsukawa = exclusive distributor + marketing authorisation holder (PMDA) · Japanese clinical study (~150) · registry shared with PMDA/Mitsukawa · yen pricing.
+> **Proposed structure:** Mitsukawa = exclusive distributor + marketing authorization holder (PMDA) · Japanese clinical study (~150) · registry shared with PMDA/Mitsukawa · yen pricing.
 
 ### ④ 긴 발화 분석
 

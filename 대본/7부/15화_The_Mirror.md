@@ -79,7 +79,7 @@ LILY: I saw it. The time it said "Read." Nine fifty-two. Two hours after I sent 
 
 NOAH: You never said anything.
 
-LILY: Because you came. You ran into that ER in your dinner suit, and you didn't leave for three days. You slept in a plastic chair and argued with every nurse about my blanket. A brother who doesn't care doesn't do that.
+LILY: Because you came. You ran into that ER in your suit, and you didn't leave for three days. You slept in a plastic chair and argued with every nurse about my blanket. A brother who doesn't care doesn't do that.
 
 NOAH: Two hours late.
 
@@ -177,7 +177,7 @@ ELENA: Seven a.m. Session three. Then the mirror. Then the speech.
 
 LILY: Perfect. You can't be late to your own IPO. And you can't be late to my mirror.
 
-CLAIRE: How did it go? Mom is pacing. She's reorganised the magazines. Twice.
+CLAIRE: How did it go? Mom is pacing. She's reorganized the magazines. Twice.
 
 LILY: Four minutes. Painless. Noah cried. Don't tell anyone.
 

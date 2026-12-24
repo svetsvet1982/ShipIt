@@ -27,7 +27,7 @@ ZOE: The top salespeople. The company sends them to Hawaii.
 
 TASHA: And Ava?
 
-NOAH: No sales experience. Four years running the front desk at a medspa.
+NOAH: No sales experience. Four years running the front desk at a med spa.
 
 ZOE: So one knows selling. One knows clinics.
 
@@ -163,7 +163,7 @@ AVA: I double-booked a patient. She drove two hours. Then waited three.
 
 NOAH: What did you do?
 
-AVA: I apologized. Paid her gas. Then I looked at why it happened. Two people could book the same slot, so I built a simple booking check. No repeats since.
+AVA: I apologized. Paid for her gas. Then I looked at why it happened. Two people could book the same slot, so I built a simple booking check. No repeats since.
 
 MARCUS: Root cause and a fix. You'd do fine in a factory.
 
@@ -302,11 +302,11 @@ AVA: Okay. I'll study the label four times.
 
 ### ④ 긴 발화 분석
 
-> **AVA (장면2):** "I apologized. Paid her gas. Then I looked at why it happened. Two people could book the same slot, so I built a simple booking check. No repeats since."
+> **AVA (장면2):** "I apologized. Paid for her gas. Then I looked at why it happened. Two people could book the same slot, so I built a simple booking check. No repeats since."
 
 | 구조 | 영어 | 기능 |
 |---|---|---|
-| ① 즉시 조치(Action) | I apologized. Paid her gas. | 피해자에게 먼저 한 일을 짧은 동사로 나열 |
+| ① 즉시 조치(Action) | I apologized. Paid for her gas. | 피해자에게 먼저 한 일을 짧은 동사로 나열 |
 | ② 원인 분석 | Then I looked at why it happened. Two people could book the same slot, | Then으로 단계를 넘기고, 근본 원인을 구체적으로 제시 |
 | ③ 재발 방지(Fix) | so I built a simple booking check. | so로 원인과 해결책을 연결 |
 | ④ 결과(Result) | No repeats since. | 측정 가능한 결과로 짧게 마무리 |

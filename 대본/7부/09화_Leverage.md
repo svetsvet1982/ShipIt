@@ -261,7 +261,7 @@ RICHARD: Of course you are. Noah. One question. My question. Is this the path to
 
 NOAH: It's the path to a billion without selling the reason we're worth one.
 
-RICHARD: …That's a good line. Did you practise it?
+RICHARD: …That's a good line. Did you practice it?
 
 NOAH: Twice. In the car. It sounded better in the car.
 

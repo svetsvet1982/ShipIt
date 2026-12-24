@@ -25,11 +25,11 @@ RITA: Bench fourteen is a microbiome startup now. They're very nice. They leave 
 
 PRIYA: Bench fourteen, next to the fume hood. I cried there twice, if you want to know. Once from chemistry, after a week of failed batches. And once from fumes, because somebody left the hood open. I still don't know who.
 
-ELENA: And the neighbours? The edible packaging people? The Friday snacks?
+ELENA: And the neighbors? The edible packaging people? The Friday snacks?
 
 RITA: They raised a Series B. Moved downtown. They left you a box. They read about you in the news.
 
-MARCUS: Edible spoons. Lemon flavour. "For the filler people. You did it."
+MARCUS: Edible spoons. Lemon flavor. "For the filler people. You did it."
 
 NOAH: Did we? Tonight it doesn't feel like it.
 
@@ -213,7 +213,7 @@ PRIYA: Then we make Korea stronger than Tom's threat. The Daeyang term sheet. Si
 
 NOAH: And Mitsukawa's ringi. Same date. Two partners. On paper. Before the vote counts.
 
-MARCUS: That's not a defence. That's leverage. Tom's threat only works if we're alone in Asia. If Daeyang and Mitsukawa are on paper with us, a price war in Korea becomes a fight against three companies, not one. That's a fight Tom can't sell to his board.
+MARCUS: That's not a defense. That's leverage. Tom's threat only works if we're alone in Asia. If Daeyang and Mitsukawa are on paper with us, a price war in Korea becomes a fight against three companies, not one. That's a fight Tom can't sell to his board.
 
 ELENA: So. Say no to Halvern. Secondary for Richard. Tender offer for the four hundred. Partners in Asia by June thirtieth.
 
@@ -259,7 +259,7 @@ RITA: It's two a.m., musketeers. You said one hour. That was five hours ago.
 
 MARCUS: Sorry, Rita. Put it on my tab. I'll pay in edible spoons.
 
-NOAH: Tomorrow, Diane at nine, so the secondary and the tender offer are legally possible before Friday. Then Ms. Han at eight p.m., which is Seoul morning, to push the Daeyang term sheet. Thursday is leverage day. Friday is the board.
+NOAH: Tomorrow, Diane at nine, so the secondary and the tender offer are legally possible before Friday. Then Ms. Han at eight p.m., which is morning in Seoul, to push the Daeyang term sheet. Thursday is leverage day. Friday is the board.
 
 ELENA: Noah. It's two a.m. Your rules.
 
@@ -282,7 +282,7 @@ NOAH: I know. Tonight was an emergency. Of the good kind. Deputy approves?
 | 7 | liquidity | 유동성(현금화 가능성) | 절정·전환. 투자자의 진짜 필요. |
 | 8 | secondary sale | 세컨더리(기존 지분 매각) | 절정·전환. 회사를 팔지 않고 현금화. |
 | 9 | tender offer | 텐더 오퍼(직원·주주 지분 매입 제안) | 절정·전환. 직원 유동성 제공. |
-| 10 | That's not a defence. That's leverage. | 그건 방어가 아니라 레버리지다. | 절정·전환. 대안을 협상력으로 전환. |
+| 10 | That's not a defense. That's leverage. | 그건 방어가 아니라 레버리지다. | 절정·전환. 대안을 협상력으로 전환. |
 
 ### ② 비즈니스 컬처 노트 — 매각이냐 독립이냐, 문제를 다시 정의하기
 큰 제안 앞에서 팀은 흔히 **"팔 것인가, 말 것인가"라는 양자택일**에 갇힌다. 하지만 이해관계자들이 원하는 것은 대개 **매각 자체가 아니라 그 결과**다. 만기가 다가온 펀드는 **유동성**, 직원은 **생활 자금**, 이사는 **위험 축소**를 원한다. 이를 분리하면 **세컨더리 매각**(기존 투자자 지분을 새 투자자에게), **텐더 오퍼**(직원 옵션 일부 현금화), **전략적 파트너십**(경쟁 위협 상쇄) 같은 대안이 보인다. 창업자 간 대화에서는 **미뤄 둔 말("I've been meaning to say…")**을 꺼내는 것이 중요하다. 리더가 다른 사람을 배려한다는 이유로 의견을 숨기면, 실제로는 **"안에서 논쟁하라"**는 원칙을 어기는 것이다.

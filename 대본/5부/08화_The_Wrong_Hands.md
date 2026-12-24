@@ -207,7 +207,7 @@ LILY: I'm Lily. Noah's sister. Five years ago, I was in an ER. Like Destiny. My 
 
 CARLA: Your nose?
 
-LILY: A medspa. A cheap deal. A different brand. Lumaderm. This is my scar.
+LILY: A med spa. A cheap deal. A different brand. Lumaderm. This is my scar.
 
 CARLA: …I can barely see it.
 
@@ -249,7 +249,7 @@ SOFIA: Noah. Greg called me. Not you. Me.
 
 NOAH: What did he say?
 
-SOFIA: He read the statement. "Monthly inventory counts at three hundred locations? We're a medspa. Not a pharmacy."
+SOFIA: He read the statement. "Monthly inventory counts at three hundred locations? We're a med spa. Not a pharmacy."
 
 NOAH: And?
 

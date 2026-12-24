@@ -49,11 +49,11 @@ PRIYA: I can. With data. Of course.
 
 ### 장면1 — 옥상, 데이터와 두려움
 
-PRIYA: I analysed my calendar. Six months. Every meeting. Every flight.
+PRIYA: I analyzed my calendar. Six months. Every meeting. Every flight.
 
 NOAH: Of course you did.
 
-PRIYA: Eleven percent of my time went to science. Eleven. The rest is budgets, hiring, board slides, and airports. I'm not complaining about the work, because it needed doing, but someone who loves it would do it better, and I'd finally have time for the lab.
+PRIYA: Eleven percent of my time went to science. Eleven. The rest was budgets, hiring, board slides, and airports. I'm not complaining about the work, because it needed doing, but someone who loves it would do it better, and I'd finally have time for the lab.
 
 NOAH: Eleven percent. That's… less than I spend on email.
 
@@ -65,7 +65,7 @@ PRIYA: I want to step into a new role. Chief Scientist. Skin booster. The toxin 
 
 NOAH: And the registry science? Elena's data?
 
-PRIYA: That too. Six years of real-world data. Nobody has analysed it properly. Because I've been in airports.
+PRIYA: That too. Six years of real-world data. Nobody has analyzed it properly. Because I've been in airports.
 
 NOAH: And CTO?
 
@@ -155,13 +155,13 @@ PRIYA: Implants are permanent, and ours are reversible, so yes, the products are
 
 ELAINE: Timeline?
 
-PRIYA: Six months of overlap. I hand over one area per month. Line C last. It's my favourite.
+PRIYA: Six months of overlap. I hand over one area per month. Line C last. It's my favorite.
 
 ELAINE: Now the most important part. The communication order. Who hears first?
 
 NOAH: The board. Then the founders. We're doing that now.
 
-ELENA: Then the science team, before anyone else. They need to hear it from Priya, in person, not from an email or a rumour in the cafeteria. If they hear "CTO steps down" from someone else, they'll assume something went wrong, and that story is very hard to undo.
+ELENA: Then the science team, before anyone else. They need to hear it from Priya, in person, not from an email or a rumor in the cafeteria. If they hear "CTO steps down" from someone else, they'll assume something went wrong, and that story is very hard to undo.
 
 PRIYA: Then all seven hundred employees. Then investors and partners. Ms. Han. Kenji. Then the outside world.
 
@@ -187,7 +187,7 @@ MARISOL: Dr. Raman. Mr. Bennett. Thank you. I read your FlexLink paper twice. Th
 
 PRIYA: Thank you. I'll be direct. Tell me about a failure. A real one. With data.
 
-MARISOL: Four years ago. A new implant coating. Two weeks before launch, my team found a sterilisation validation failure.
+MARISOL: Four years ago. A new implant coating. Two weeks before launch, my team found a sterilization validation failure.
 
 NOAH: What did you do?
 
@@ -295,7 +295,7 @@ NOAH: November eighteenth. I'll be there. The whole time. Write it on the napkin
 | New role | **Chief Scientist & co-founder** — skin booster, toxin science (Daeyang), FlexLink 2, registry science · reports to CEO · board seat kept · no comp change |
 | One-year success | Skin booster in Korean trials · toxin data with Daeyang · first registry paper · 60% science time (measured quarterly) |
 | CTO profile | Scale (300-person R&D) · manufacturing transfers · 3-continent regulatory · **humility** |
-| Candidate | **Dr. Marisol Vega** — failure story: sterilisation validation 3/30, disclosed same day, 6-month delay |
+| Candidate | **Dr. Marisol Vega** — failure story: sterilization validation 3/30, disclosed same day, 6-month delay |
 | Handover | 6 months · one area per month · Line C last |
 | Communication order | Board → founders → science team (from Priya, in person) → all 700 → investors & partners (Han, Kenji) → outside |
 | Headline | *"Co-founder returns to the lab. Veyra appoints a CTO for its next stage."* |

@@ -17,7 +17,7 @@
 
 ### 도입 — 4월 21일 오전 10시, 강남 임시 사무실
 
-GRACE: Good news first. The ministry approved Veyra Fill. Made in Ochang. Domestic manufacturing licence. Last Thursday.
+GRACE: Good news first. The ministry approved Veyra Fill. Made in Ochang. Domestic manufacturing license. Last Thursday.
 
 ZOE: So we launch on May sixth. As planned. Fifteen days.
 
@@ -43,7 +43,7 @@ HAEUN: People say he once made a laser company cry. A sales director. A grown ma
 
 ZOE: Great. Who's bringing tissues?
 
-GRACE: Dr. Choi is coming with us, because doctors listen to doctors. Not to sales people, and honestly, not even to me. If I say Veyra is safer, it sounds like marketing. If Dr. Choi says it, with his own cases behind him, it sounds like medicine.
+GRACE: Dr. Choi is coming with us, because doctors listen to doctors. Not to salespeople, and honestly, not even to me. If I say Veyra is safer, it sounds like marketing. If Dr. Choi says it, with his own cases behind him, it sounds like medicine.
 
 ZOE: Then we go in with a doctor. And a plan. What's the plan?
 
@@ -129,9 +129,9 @@ HAEUN: And it matches the message test. Can I show you? I finished it last night
 
 ZOE: Please.
 
-HAEUN: Doctors, two hundred. Their favourite: "The filler that lets you sleep at night." Confidence. Not fear.
+HAEUN: Doctors, two hundred. Their favorite: "The filler that lets you sleep at night." Confidence. Not fear.
 
-GRACE: And consumers, one thousand. Their favourite: "Natural now. Reversible always."
+GRACE: And consumers, one thousand. Their favorite: "Natural now. Reversible always."
 
 ZOE: "Natural now. Reversible always." That's better than anything I wrote for America.
 
@@ -169,7 +169,7 @@ YUNA: And I'll tell my own story. Not a testimonial. A warning. Three years ago.
 
 GRACE: You had a complication?
 
-YUNA: The skin went grey, right here, and I was terrified. My doctor recognised it and dissolved it fast, so I was lucky. But I never asked about dissolving before the treatment. Most of my viewers won't ask that question either.
+YUNA: The skin went gray, right here, and I was terrified. My doctor recognized it and dissolved it fast, so I was lucky. But I never asked about dissolving before the treatment. Most of my viewers won't ask that question either.
 
 ZOE: You've never told your viewers?
 
@@ -179,7 +179,7 @@ GRACE: That's exactly the problem. Safety is assumed. Until it isn't.
 
 YUNA: Pay me for the education video. Not for selling. And send it to the review committee first.
 
-ZOE: Deal. Grace, legal review tomorrow. Yuna, you just became my favourite person in Korea.
+ZOE: Deal. Grace, legal review tomorrow. Yuna, you just became my favorite person in Korea.
 
 ### 절정·전환 — 4월 22일 오전 8시(서울 밤 10시), 오스틴 화상
 

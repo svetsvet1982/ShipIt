@@ -79,7 +79,7 @@ ELENA: Very low risk. But watch for infection signs. Redness, warmth, swelling t
 
 DIANE: How soon would signs appear?
 
-ELENA: Usually days. Sometimes weeks. They call us, or our twenty-four-hour nurse hotline.
+ELENA: Usually days. Sometimes weeks. Patients can call us, or our twenty-four-hour nurse hotline.
 
 NOAH: And the end of the letter. I want an apology.
 
@@ -159,7 +159,7 @@ KEISHA: Call my patients with me. Tonight. I don't want to do it alone.
 
 AVA: I'll be there at six. With Elena's guidance. And pizza.
 
-DEREK: Bad one. Haddad's office cancelled the lunch training. "We'll wait and see."
+DEREK: Bad one. Haddad's office canceled the lunch training. "We'll wait and see."
 
 NOAH: That's fair. Trust has to be re-earned. We'll go back later.
 
@@ -241,7 +241,7 @@ NOAH: Read them. Slowly.
 
 ZOE: Recall effectiveness. Ninety-seven percent of units accounted for. Returned or confirmed used.
 
-ELENA: Infections. Zero. Adverse events linked to the recall lots. Zero.
+ELENA: Infections. Zero. Adverse events linked to the recalled lots. Zero.
 
 DIANE: FDA classified it Class Two. Ms. Ortega called it "a textbook recall."
 

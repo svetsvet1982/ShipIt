@@ -19,7 +19,7 @@
 
 VICTOR: Noah. Welcome to Bluewater. I've read your deck twice. Rebecca has read it four times. She has questions.
 
-REBECCA: Twenty-three, to be precise. I've prioritised them. Don't worry.
+REBECCA: Twenty-three, to be precise. I've prioritized them. Don't worry.
 
 NOAH: Thanks for having us. Paul Novak, our CFO. Dr. Priya Raman, CTO. Dr. Elena Ruiz, Chief Medical Officer.
 
@@ -105,7 +105,7 @@ RICHARD: I've been telling you, Victor. He's annoyingly honest.
 
 REBECCA: Thirty million for "new products." That's vague. What exactly?
 
-PRIYA: Two programmes. The first is a skin booster using FlexLink chemistry, so we're building on technology we already own and understand. The second is early work on a neurotoxin, through a partner, because we don't have that expertise in-house, and pretending otherwise would simply waste your money.
+PRIYA: Two programs. The first is a skin booster using FlexLink chemistry, so we're building on technology we already own and understand. The second is early work on a neurotoxin, through a partner, because we don't have that expertise in-house, and pretending otherwise would simply waste your money.
 
 REBECCA: Which partner?
 
@@ -131,7 +131,7 @@ PRIYA: I know. I used to be one of them. That's why layer one isn't enough.
 
 ELENA: Layer two. The safety system. Twelve thousand certified injectors. Serial scans. A registry of every vascular event.
 
-REBECCA: Why is that a moat? Halvern could build a training programme.
+REBECCA: Why is that a moat? Halvern could build a training program.
 
 ELENA: They could, and they probably will. But our registry gets better with every injection, because every vascular event teaches us something about prevention and treatment. That's six years of real-world data from twelve thousand certified injectors. A competitor can copy a training manual in a month, but you can't buy six years.
 
@@ -149,7 +149,7 @@ NOAH: Exactly. Our rule is our brand. And our brand costs them money to imitate.
 
 REBECCA: …That's a better answer than I expected. I'm crossing out question nine.
 
-VICTOR: Then let me ask the question nobody in this room wants. The Financial Ledger. December. "Halvern exploring a bid."
+VICTOR: Then let me ask the question nobody here wants to hear. The Financial Ledger. December. "Halvern exploring a bid."
 
 NOAH: I read it. Like everyone else.
 
@@ -255,7 +255,7 @@ ELENA: One hundred square meters. Paris was ten.
 
 PRIYA: We've come a long way since Paris. And a long way from the lab.
 
-NOAH: Reply for me, Paul? "Yes, the second day. Honoured. Noah."
+NOAH: Reply for me, Paul? "Yes, the second day. Honored. Noah."
 
 PAUL: Sent. And another message. From "T." "Still on for March? I'll book somewhere nice."
 

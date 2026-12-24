@@ -91,7 +91,7 @@ MARCUS: Agreed.
 
 DIANE: Noted. In writing. Term two.
 
-MARTIN: Exclusivity. In the Southwest. Veyra sells to Glow. No other medspas in Arizona, Nevada, New Mexico, Texas.
+MARTIN: Exclusivity. In the Southwest. Veyra sells to Glow. No other med spas in Arizona, Nevada, New Mexico, Texas.
 
 DEREK: Texas? That includes Keisha's clinic. And dozens of independents.
 
@@ -103,7 +103,7 @@ GREG: That's very noble. It's also bad for my competitive position.
 
 SOFIA: Can I ask why you want exclusivity? What problem does it solve for you?
 
-GREG: Marketing. Right now every medspa says it's safe, and patients can't tell the difference. I want patients in the Southwest to hear "Ready-certified" and think of one name. I want them to say, "That means Glow."
+GREG: Marketing. Right now every med spa says it's safe, and patients can't tell the difference. I want patients in the Southwest to hear "Ready-certified" and think of one name. I want them to say, "That means Glow."
 
 SOFIA: That's a real goal. But exclusivity isn't the only way to get there.
 

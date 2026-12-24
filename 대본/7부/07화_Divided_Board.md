@@ -195,7 +195,7 @@ PAUL: "Halvern increases its offer to one point three billion. Conditional on si
 
 RICHARD: One point three. He moved a hundred million in two weeks. That's negotiation working.
 
-JONATHAN: Or that's an exploding offer, designed to stop you thinking. In my experience, a buyer who's confident gives you time, because he believes the numbers will win. A buyer who adds a deadline is usually worried about what you'll learn if you wait.
+JONATHAN: Or that's an exploding offer, designed to stop you from thinking. In my experience, a buyer who's confident gives you time, because he believes the numbers will win. A buyer who adds a deadline is usually worried about what you'll learn if you wait.
 
 ELAINE: An offer that explodes is an offer that's nervous. Why is Tom nervous?
 
@@ -247,7 +247,7 @@ ELAINE: Seven years ago, in my study, I asked you a question. Do you remember?
 
 NOAH: "What's the one thing?"
 
-ELAINE: Then. And what's the one thing now?
+ELAINE: That was then. What's the one thing now?
 
 NOAH: …I don't know. Two weeks ago, I'd have said it immediately: patient safety, no shortcuts. Now everything sounds like a reason. The money sounds like a reason, the employees sound like a reason, and the rules sound like a reason. I can't hear the one thing anymore.
 
@@ -261,7 +261,7 @@ MARCUS: Noah. I heard. I'll call Priya and Elena. I know a place.
 
 NOAH: Where?
 
-MARCUS: The old lab. The shared one. On Burnet Road. The landlord still owes me a favour.
+MARCUS: The old lab. The shared one. On Burnet Road. The landlord still owes me a favor.
 
 ELAINE: And Noah. Bring the napkin. I've kept it in my safe for seven years. Tonight, it's yours again.
 
@@ -303,11 +303,11 @@ ELAINE: And Noah. Bring the napkin. I've kept it in my safe for seven years. Ton
 
 ### ④ 긴 발화 분석
 
-> **JONATHAN (절정·전환):** "Or that's an exploding offer, designed to stop you thinking. In my experience, a buyer who's confident gives you time, because he believes the numbers will win. A buyer who adds a deadline is usually worried about what you'll learn if you wait."
+> **JONATHAN (절정·전환):** "Or that's an exploding offer, designed to stop you from thinking. In my experience, a buyer who's confident gives you time, because he believes the numbers will win. A buyer who adds a deadline is usually worried about what you'll learn if you wait."
 
 | 구조 | 영어 | 기능 |
 |---|---|---|
-| ① 재정의(이름 붙이기) | Or that's an exploding offer, designed to stop you thinking. | 상대가 "협상 성공"이라 본 것을 다른 이름으로 다시 규정 |
+| ① 재정의(이름 붙이기) | Or that's an exploding offer, designed to stop you from thinking. | 상대가 "협상 성공"이라 본 것을 다른 이름으로 다시 규정 |
 | ② 경험 근거(대비 A) | In my experience, a buyer who's confident gives you time, because he believes the numbers will win. | 자신 있는 인수자의 행동과 그 이유 |
 | ③ 대비 B(함의) | A buyer who adds a deadline is usually worried about what you'll learn if you wait. | 마감의 숨은 의도를 드러내 압박을 약점으로 뒤집음 |
 

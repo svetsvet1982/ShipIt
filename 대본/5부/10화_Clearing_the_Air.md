@@ -237,7 +237,7 @@ PRIYA: Write it on the wall. Rule five.
 
 GREG: Sofia. And Dr. Ruiz. Together. That's new.
 
-ELENA: Greg, we heard you. You said you're a medspa, not a pharmacy, and you were right that hand counts at three hundred locations would cost too much. So instead of arguing, we built something that isn't a pharmacy at all.
+ELENA: Greg, we heard you. You said you're a med spa, not a pharmacy, and you were right that hand counts at three hundred locations would cost too much. So instead of arguing, we built something that isn't a pharmacy at all.
 
 SOFIA: A phone scan. Two seconds per syringe. Two minutes per month. Alerts within a day.
 

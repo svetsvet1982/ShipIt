@@ -33,7 +33,7 @@ INGRID: And Dr. Ruiz sent the five principles in writing. Plus the JV veto. Fjor
 
 ELAINE: Then the motion. To decline Halvern's offer. And to pursue the secondary, the tender offer, Daeyang, and Mitsukawa.
 
-DIANE: Moved and seconded. All in favour?
+DIANE: Moved and seconded. All in favor?
 
 VICTOR: Aye.
 
@@ -81,19 +81,19 @@ ELAINE: Inside, argue. Outside, one voice. We'll vote on the wording. Then it's 
 
 DIANE: For the record. The motion is to send the letter as drafted. Including "Our answer is final."
 
-ELAINE: In favour?
+ELAINE: In favor?
 
-VICTORIA: In favour. Tom respects clarity. He just never offers it.
+VICTORIA: In favor. Tom respects clarity. He just never offers it.
 
-PRIYA: In favour.
+PRIYA: In favor.
 
-VICTOR: In favour.
+VICTOR: In favor.
 
-INGRID: In favour.
+INGRID: In favor.
 
-NOAH: In favour.
+NOAH: In favor.
 
-ELAINE: In favour. Against?
+ELAINE: In favor. Against?
 
 RICHARD: Against. Please record it. And then I'll support it. Outside, one voice.
 

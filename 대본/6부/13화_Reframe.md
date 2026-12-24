@@ -69,7 +69,7 @@ SOFIA: Let's do five whys. Why are sales low? Because nurses order small amounts
 
 JAMES: Why? Because they're independent. One room. And many aren't VAT-registered. Two sixty-four a syringe.
 
-PAUL: We knew that in April. Gareth showed us the two sixty-four on day one, and Chloe told us to our faces in June. We wrote it down, we modelled it, and then we didn't act on it. That's on finance.
+PAUL: We knew that in April. Gareth showed us the two sixty-four on day one, and Chloe told us to our faces in June. We wrote it down, we modeled it, and then we didn't act on it. That's on finance.
 
 SOFIA: Blameless, Paul.
 
@@ -183,7 +183,7 @@ JAMES: Fraser passed his retake. He wants to publish the Edinburgh case. With ou
 
 ### 절정·전환 — 법무 확인과 재출범 결정
 
-ELENA: A British case series. By a sceptical surgeon. That's what doctors will read.
+ELENA: A British case series. By a skeptical surgeon. That's what doctors will read.
 
 NOAH: Before we launch anything, Imogen. Can we say "only medical professionals"? Legally?
 

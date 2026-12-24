@@ -79,7 +79,7 @@ JAMES: Mr. Whitmore is right. It's small. So I'd add NHS emergency data. It's in
 
 CARTWRIGHT: Summarise it for us, please.
 
-JAMES: Filler complications seen in A and E rose sharply over the last five years. In most of the cases where the injector could be identified, it was a non-medical practitioner, often working alone, with no access to the enzyme.
+JAMES: Filler complications seen in A and E have risen sharply over the last five years. In most of the cases where the injector could be identified, it was a non-medical practitioner, often working alone, with no access to the enzyme.
 
 NOAH: He did his homework. Ten years of it.
 
@@ -247,7 +247,7 @@ RICHARD: Noah. Have you seen the Financial Ledger? Page three. "Halvern explorin
 
 NOAH: A bid? For us?
 
-RICHARD: Nobody has called me. Yet. It may be nothing more than a rumour, but rumours like this move people. The board will ask questions on the tenth, so be ready with a clear position, not just a reaction.
+RICHARD: Nobody has called me. Yet. It may be nothing more than a rumor, but rumors like this move people. The board will ask questions on the tenth, so be ready with a clear position, not just a reaction.
 
 NOAH: Understood. Thanks, Richard.
 
